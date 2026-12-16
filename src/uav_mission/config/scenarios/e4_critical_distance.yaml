@@ -1,0 +1,29 @@
+# Emergency scenario (8.5 "closer than the critical distance"): while the drone hovers at
+# checkpoint 1 a box appears west of it, toward leg 2 (P1 -> P2 heads west-north-west), its
+# surface 0.40 m from the drone centre, closer than obstacle_detection.critical_distance
+# (0.5 m) and the safety margin. Placed relative to the drone (world axes) at the trigger
+# moment; the drone is not moving then. West, not on the diagonal: the Iris rotors sit on the
+# diagonals (motors at (+-0.13; +-0.22) m, rotor radius 0.1 m), and a box 0.34 m north-west
+# of the centre touched the north-west rotor (heading jumped 0.35 rad); to the west the rear
+# rotors end at x = -0.23 m, 0.17 m from the box.
+# Expected: critical_distance reported, no motion toward the box; the next path first leads
+# out of the margin zone (start cell moved within planner.start_search_radius), then the
+# mission continues. Not judged by mission success but by the safe reaction. Checkpoints 2-4
+# stay more than 0.8 m from the box; checkpoint 5 is 0.76 m away (outside the 0.7 m margin)
+# and is approached from the nearest free cell.
+/**:
+  ros__parameters:
+    scenario:
+      name: e4_critical_distance
+      fly_mission: true
+    obstacles:
+      names: [e4_box]
+      x: [-0.55]                # m from the drone, world axes (west, slightly north)
+      y: [0.2]
+      size_x: [0.3]
+      size_y: [0.3]
+      height: [4.0]
+      trigger: [holding]        # hovering at checkpoint 1
+      trigger_leg: [1]
+      trigger_delay: [0.1]
+      relative_to_drone: [true]

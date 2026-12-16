@@ -1,0 +1,9 @@
+# T5 (table 6): studied parameter "waypoint acceptance tolerance", value 0.40 m.
+# Same route R13, start and everything else as T2; no extra obstacles.
+/**:
+  ros__parameters:
+    scenario:
+      name: t5_tolerance_040
+      fly_mission: true
+    waypoint:
+      acceptance_tolerance: 0.40

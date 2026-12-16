@@ -1,0 +1,21 @@
+# Emergency scenario (FR-12, 8.5 "no path to the checkpoint"): before takeoff a bar closes
+# the only passage from the start room to the rest of the maze (the gap x = 5,
+# -1 < y < 2 between the partition and the south wall), so checkpoint 1 is unreachable.
+# Expected: planning fails, retries until timeouts.replan, failsafe landing, state FAILED,
+# no velocity commands after the landing started. Not a success scenario.
+/**:
+  ros__parameters:
+    scenario:
+      name: e1_no_path
+      fly_mission: true
+    obstacles:
+      names: [e1_bar]
+      x: [5.0]
+      y: [0.5]
+      size_x: [0.4]
+      size_y: [3.2]             # from the south wall into the partition end
+      height: [4.0]
+      trigger: [start]
+      trigger_leg: [1]
+      trigger_delay: [0.0]
+      relative_to_drone: [false]

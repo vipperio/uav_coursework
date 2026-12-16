@@ -1,0 +1,20 @@
+# Emergency scenario (8.5 "no odometry"): the mission nodes read /odometry through
+# sensor_relay, which stops passing it on 2 s into leg 2 (SLAM keeps the real topic).
+# Expected: the safety monitor reports odometry as lost, failsafe landing, FAILED,
+# no velocity commands after the landing started.
+/**:
+  ros__parameters:
+    scenario:
+      name: e3_odometry_loss
+      fly_mission: true
+    topics:
+      odometry: /sensor_relay/odometry
+    sensor_dropout:
+      names: [odometry]
+      input_topics: [/odometry]
+      output_topics: [/sensor_relay/odometry]
+      message_types: [nav_msgs/msg/Odometry]
+      trigger: [following]
+      trigger_leg: [2]
+      trigger_delay: [2.0]
+      duration: [0.0]

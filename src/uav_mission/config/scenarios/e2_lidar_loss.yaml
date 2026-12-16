@@ -1,0 +1,20 @@
+# Emergency scenario (8.5 "no LiDAR"): the mission nodes read the scan through
+# sensor_relay, which stops passing it on 2 s into leg 2. SLAM keeps the real /scan.
+# Expected: the follower holds (no motion without a scan), the safety monitor reports the
+# scan as lost, failsafe landing, FAILED, no velocity commands after the landing started.
+/**:
+  ros__parameters:
+    scenario:
+      name: e2_lidar_loss
+      fly_mission: true
+    topics:
+      scan: /sensor_relay/scan
+    sensor_dropout:
+      names: [scan]
+      input_topics: [/scan]
+      output_topics: [/sensor_relay/scan]
+      message_types: [sensor_msgs/msg/LaserScan]
+      trigger: [following]
+      trigger_leg: [2]
+      trigger_delay: [2.0]
+      duration: [0.0]           # 0: lost until the end

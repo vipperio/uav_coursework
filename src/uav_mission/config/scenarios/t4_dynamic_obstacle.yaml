@@ -1,0 +1,22 @@
+# T4 (table 5, methodology 8.4): dynamic obstacle. One second after the drone has started
+# following the path of leg 1 a 0.5 x 0.5 m box appears on that path, about 2 m ahead of
+# the drone, not at a checkpoint, the room around it stays open.
+# Other coordinates (examiner): ./scripts/run_mission.sh t4_dynamic_obstacle --obstacle X Y
+# (Gazebo world frame). Success: the drone stops, the map shows the box, the path is
+# replanned and the mission continues to the landing.
+/**:
+  ros__parameters:
+    scenario:
+      name: t4_dynamic_obstacle
+      fly_mission: true
+    obstacles:
+      names: [t4_box]
+      x: [6.2]                  # world frame, m: on the planned leg 1 (8.4; 1.8) -> (5.6; 1.0)
+      y: [1.2]
+      size_x: [0.5]
+      size_y: [0.5]
+      height: [4.0]
+      trigger: [following]
+      trigger_leg: [1]
+      trigger_delay: [1.0]      # s after the start of the leg
+      relative_to_drone: [false]

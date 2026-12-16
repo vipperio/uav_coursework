@@ -1,0 +1,7 @@
+# Scenario T2 (table 5): full flight over route R13 without additional obstacles.
+# Success: every checkpoint reached within the tolerance, landing completed.
+/**:
+  ros__parameters:
+    scenario:
+      name: t2_route
+      fly_mission: true

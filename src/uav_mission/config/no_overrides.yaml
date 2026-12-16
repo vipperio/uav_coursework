@@ -1,0 +1,6 @@
+# Default overrides file of mission.launch.py: changes nothing. run_mission.sh replaces it
+# with a generated file when the command line overrides parameters (e.g. --obstacle X Y).
+/**:
+  ros__parameters:
+    scenario_overrides:
+      source: none

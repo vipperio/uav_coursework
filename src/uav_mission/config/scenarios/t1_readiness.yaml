@@ -1,0 +1,7 @@
+# Scenario T1 (table 5): start all components and check topics, services, nodes and TF.
+# Success: the mission manager reaches COMPLETED after a passed prearm check; no flight.
+/**:
+  ros__parameters:
+    scenario:
+      name: t1_readiness
+      fly_mission: false

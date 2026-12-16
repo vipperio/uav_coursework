@@ -1,0 +1,176 @@
+# Mission parameters for variant 13 (base experiment), shared by all nodes of uav_mission.
+# All variant-specific numbers live here (NFR-2); the code contains none of them.
+# A scenario file (config/scenarios/*.yaml) is loaded after this one and overrides keys.
+# Times are seconds of simulation time (/clock), not wall-clock time.
+/**:
+  ros__parameters:
+    scenario:
+      name: base
+      fly_mission: true           # false: only the readiness check (scenario T1)
+
+    route:
+      # Route R13, offsets (dx; dy) in metres from the start pose.
+      # Targets: x = x0 - dx, y = y0 - dy (formulas (3), (4)), in the SLAM frame "map".
+      offsets_x: [4.6, 7.0, 8.2, 6.4, 4.6]
+      offsets_y: [0.8, -0.4, -1.1, 0.5, 1.4]
+
+    planner:
+      # Algorithm B: A*, diagonal heuristic, 8 neighbours, weight 1.0.
+      algorithm: astar            # astar | weighted_astar | dijkstra
+      neighborhood: 8             # 4 | 8
+      heuristic: diagonal         # manhattan | diagonal | euclidean | none
+      heuristic_weight: 1.0
+      # m, a blocked start cell (drone inside the inflated zone, e.g. an obstacle appeared
+      # next to it) is moved to the nearest free cell: the path first leads out of the zone.
+      # Must exceed the planning inflation (safety_margin + tracking_error_allowance).
+      start_search_radius: 1.0
+      # m, a checkpoint inside the planning zone but outside the safety margin (an obstacle
+      # 0.7-0.8 m from it) is approached at the nearest free cell this close to it. Must not
+      # exceed tracking_error_allowance: the checkpoint itself stays outside safety_margin.
+      goal_search_radius: 0.1
+
+    map:
+      occupied_threshold: 65      # OccupancyGrid value >= threshold -> occupied
+      allow_unknown_cells: true   # methodology 8.1: plan through unknown with extra cost
+      unknown_cell_cost_factor: 3.0
+      safety_margin: 0.7          # m, base safety margin of the variant
+      # m, added to the inflation for planning only: the follower deviates from the plan
+      # (corner switching, control lag), so the flight keeps safety_margin in reality.
+      tracking_error_allowance: 0.1
+      scan_overlay_enabled: true  # mark fresh LiDAR returns as obstacles on the SLAM map
+      scan_overlay_max_range: 4.0 # m
+
+    smoothing:
+      mode: until_converged       # disabled | single_pass | until_converged
+      max_iterations: 50
+
+    path_following:
+      max_speed: 0.6              # m/s, route speed limit of the variant
+      min_speed: 0.05             # m/s, floor so the drone does not stall short of the point
+      approach_gain: 0.8          # 1/s, speed = gain * remaining distance (to goal or corner)
+      lookahead_distance: 0.5     # m, carrot distance along the path
+      corner_angle_threshold: 0.35  # rad, sharper turns are corners
+      corner_switch_distance: 0.1   # m, the carrot passes a corner only this close to it
+
+    waypoint:
+      acceptance_tolerance: 0.20  # m, studied parameter (base value)
+      settle_time: 1.0            # s, must stay inside tolerance this long
+      hold_time: 1.0              # s, hover with a zero command after the arrival
+
+    obstacle_detection:
+      critical_distance: 0.5      # m, any closer LiDAR return -> stop and replan
+      # m, return inside the heading sector -> stop and replan. Must exceed the margin plus
+      # the braking distance from max_speed (~0.29 m measured) plus the reaction distance
+      # (~0.2 s x 0.6 m/s): 0.7 + 0.29 + 0.12 = 1.11 m; walls ahead of the planned path
+      # came no closer than 1.19 m in the experiments.
+      stop_distance_ahead: 1.15
+      heading_sector_half_angle: 0.35  # rad
+      goal_clearance: 0.5         # m, returns farther than (remaining path + this) are ignored
+      # Any return inside the safety margin within +-near_sector_half_angle of the direction of
+      # motion stops the drone as well: it must not fly on through the margin zone when an
+      # obstacle appears beside the path (narrow sector above misses it).
+      near_stop_distance: 0.7     # m (= map.safety_margin)
+      near_sector_half_angle: 1.2 # rad
+      # m (= map.safety_margin): a return in the heading sector stops the drone only if it is
+      # this close to the path ahead. Without it a detour that passes an obstacle at the
+      # planning inflation (0.8 m) but still points at it from 1.1 m away stopped the drone
+      # again after every replan (demo, box on leg 4: 101 replans, leg timeout).
+      path_corridor_half_width: 0.7
+
+    flight:
+      takeoff_altitude: 2.0       # m
+      takeoff_reached_ratio: 0.9  # takeoff is done at this share of the altitude
+      altitude_hold_gain: 0.5     # 1/s, vertical speed = gain * altitude error
+      max_vertical_speed: 0.3     # m/s
+      min_flight_height: 1.0      # m above the ground after takeoff; lower: crash -> failsafe
+      guided_mode: 4              # ArduCopter GUIDED
+      land_mode: 9                # ArduCopter LAND
+
+    timeouts:                     # s of simulation time
+      system_ready: 120.0         # readiness check (topics, services, TF, prearm)
+      takeoff: 40.0
+      leg: 120.0
+      mission: 900.0
+      replan: 15.0                # no valid path for this long -> failsafe landing
+      landing: 60.0
+
+    service_calls:
+      call_timeout: 5.0           # s, waiting for one response
+      retry_delay: 1.0            # s, pause before the next attempt
+      max_attempts: 3             # mode switch, arm, takeoff, land
+      prearm_max_attempts: 60     # prearm fails until the EKF has converged
+
+    replanning:
+      retry_delay: 1.0            # s, pause between planning attempts after a failure
+      path_check_period: 0.5      # s, re-validate the current path on the newest map/scan
+      # s, a checkpoint that stays inside the safety zone of an obstacle this long is skipped
+      # and the mission goes on to the next one (0: never skip, failsafe after
+      # timeouts.replan). Two planning attempts (retry_delay 1 s) tell a real obstacle from a
+      # passing false return; longer waits keep a drone that braked inside the zone there
+      # (demo leg 3: 5 s at 0.57 m). Must be shorter than timeouts.replan.
+      skip_blocked_waypoint_after: 2.0
+
+    data_freshness:               # s, maximum age before a source is considered lost
+      odometry: 1.0
+      scan: 1.0
+      map: 5.0
+      tf: 1.0
+      vehicle_status: 2.0
+
+    readiness:
+      # Nodes that must be running before the mission starts (FR-1, scenario T1).
+      required_nodes: [planner, path_follower, safety_monitor, mission_logger,
+                       cartographer_node, cartographer_occupancy_grid_node]
+      # A node also counts as running when its own output topic has a publisher: the graph
+      # list of node names missed a running node once under load (T2 series, run 1).
+      node_output_topics: [planner=/planner/reports, path_follower=/path_follower/events,
+                           safety_monitor=/safety/status,
+                           mission_logger=/mission_logger/run_directory,
+                           cartographer_node=/submap_list,
+                           cartographer_occupancy_grid_node=/map]
+
+    rates:                        # Hz of simulation time
+      control: 10.0               # mission manager tick and velocity commands
+      safety: 10.0
+      telemetry: 5.0
+
+    metrics:
+      min_turn_angle: 0.05        # rad, smaller heading changes are not turns
+      min_travel_step: 0.02       # m, odometry jitter below this is not travelled distance
+
+    logging:
+      output_root: experiments    # relative paths are resolved against the working directory
+      finish_delay: 2.0           # s, nodes wait this long after a terminal state, then exit
+
+    frames:
+      map: map                    # SLAM frame used for planning
+      base_link: base_link
+      # ArduPilot reads cmd_vel with frame_id "map" as its ENU earth frame, whose axes are the
+      # axes of "odom" (Gazebo world). Velocities are rotated from the SLAM map into it.
+      command_reference: odom
+      command_frame_id: map
+      # The SLAM map is planar (z of map -> base_link is 0): the height comes from this frame.
+      height_reference: odom
+
+    topics:
+      vehicle_status: /ap/v1/status
+      velocity_command: /ap/v1/cmd_vel
+      odometry: /odometry
+      scan: /scan
+      map: /map
+      mission_state: /mission/state
+      mission_goal: /mission/goal
+      mission_events: /mission/events
+      planned_path: /planner/path
+      plan_reports: /planner/reports
+      safety_events: /safety/events
+      safety_status: /safety/status
+      follower_events: /path_follower/events
+      scenario_events: /scenario/events   # obstacles created, sensor dropouts (scenarios)
+      run_directory: /mission_logger/run_directory
+
+    services:
+      prearm_check: /ap/v1/prearm_check
+      mode_switch: /ap/v1/mode_switch
+      arm_motors: /ap/v1/arm_motors
+      takeoff: /ap/v1/experimental/takeoff

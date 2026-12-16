@@ -1,0 +1,21 @@
+# T3 (table 5): static obstacle created before takeoff. A 0.6 x 0.6 m box stands on the
+# straight line start -> P1 (world (8.4; 1.8) -> (3.8; 1.0)) and on the path planned
+# without it; the detour south of it is free (checked with the planner and the SDF walls:
+# leg 1 grows from 4.70 to 5.30 m). The box is at least 1.6 m from every checkpoint.
+# Success: a detour is planned around the box, all checkpoints reached, landing.
+/**:
+  ros__parameters:
+    scenario:
+      name: t3_static_obstacle
+      fly_mission: true
+    obstacles:
+      names: [t3_box]
+      x: [6.3]                  # world frame, m
+      y: [1.45]
+      size_x: [0.6]
+      size_y: [0.6]
+      height: [4.0]             # above the flight altitude: the 2D LiDAR sees it
+      trigger: [start]          # created as soon as the scenario nodes run, before takeoff
+      trigger_leg: [1]
+      trigger_delay: [0.0]
+      relative_to_drone: [false]

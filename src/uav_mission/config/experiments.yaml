@@ -1,0 +1,6 @@
+# Experiment T5 for variant 13: studied parameter is the waypoint acceptance tolerance.
+# Only this parameter changes between runs; everything else comes from mission.yaml.
+studied_parameter: waypoint.acceptance_tolerance
+base_value: 0.20
+values: [0.10, 0.20, 0.40]
+repetitions: 1

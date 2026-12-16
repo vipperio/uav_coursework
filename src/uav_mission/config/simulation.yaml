@@ -1,0 +1,9 @@
+# Simulation start pose (world frame of maze.sdf), passed to iris_maze.launch.py as x:=, y:=.
+# Chosen so that every R13 target keeps the safety margin from the maze walls
+# (the calculation is in README.md, section "Start pose").
+spawn_x: 8.4
+spawn_y: 1.8
+spawn_yaw: 0.0
+world: maze
+# 2D LiDAR (sensor_msgs/LaserScan on /scan): the SLAM and the planner work on a plane.
+lidar_dim: 2
