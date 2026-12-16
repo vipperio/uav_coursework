@@ -1,0 +1,243 @@
+{
+  "scenario": "e2_lidar_loss",
+  "final_state": "failed",
+  "final_reason": "failsafe landing finished, disarmed",
+  "ready_for_mission": false,
+  "targets": [
+    [
+      -4.582802753970018,
+      -0.7852096401037063
+    ],
+    [
+      -6.982802753970018,
+      0.41479035989629376
+    ],
+    [
+      -8.182802753970018,
+      1.1147903598962938
+    ],
+    [
+      -6.382802753970019,
+      -0.48520964010370626
+    ],
+    [
+      -4.582802753970018,
+      -1.3852096401037062
+    ]
+  ],
+  "metrics": {
+    "planned_path_length_m": 7.47419727414057,
+    "travelled_distance_m": 6.64136568253133,
+    "planning_time_total_ms": 38.45973700003924,
+    "planning_time_max_ms": 21.881007000047248,
+    "expanded_cells_total": 636,
+    "plan_count": 2,
+    "replan_count": 0,
+    "straight_moves": 101,
+    "diagonal_moves": 39,
+    "turn_count": 1,
+    "mission_duration_s": 27.000000000000004,
+    "min_obstacle_distance_m": 0.953721821308136,
+    "max_waypoint_error_m": 0.06321801527401312,
+    "mean_waypoint_error_m": 0.06321801527401312,
+    "waypoints_reached": 1,
+    "success": false,
+    "waypoint_errors": [
+      {
+        "index": 1,
+        "target": [
+          -4.582802753970018,
+          -0.7852096401037063
+        ],
+        "actual": [
+          -4.519629985663217,
+          -0.7828182389159951
+        ],
+        "error": 0.06321801527401312
+      }
+    ],
+    "plans": [
+      {
+        "request_id": 19700000000,
+        "is_replan": false,
+        "success": true,
+        "planning_time_ms": 21.881007000047248,
+        "search_time_ms": 8.691196000086165,
+        "expanded_cells": 446,
+        "path_length_m": 4.759860085725411
+      },
+      {
+        "request_id": 31500000000,
+        "is_replan": false,
+        "success": true,
+        "planning_time_ms": 16.578729999991992,
+        "search_time_ms": 2.825838000035219,
+        "expanded_cells": 190,
+        "path_length_m": 2.714337188415159
+      }
+    ],
+    "skipped_waypoints": []
+  },
+  "obstacles": [],
+  "event_counts": {
+    "system_ready": 1,
+    "state_changed": 11,
+    "service_call": 13,
+    "service_result": 13,
+    "mission_started": 1,
+    "takeoff_completed": 1,
+    "plan_requested": 2,
+    "planned": 2,
+    "waypoint_reached": 1,
+    "sensor_dropout": 1,
+    "data_lost": 1,
+    "failsafe": 1,
+    "mission_finished": 1
+  },
+  "parameters": {
+    "scenario.name": "e2_lidar_loss",
+    "scenario.fly_mission": true,
+    "route.offsets_x": [
+      4.6,
+      7.0,
+      8.2,
+      6.4,
+      4.6
+    ],
+    "route.offsets_y": [
+      0.8,
+      -0.4,
+      -1.1,
+      0.5,
+      1.4
+    ],
+    "planner.algorithm": "astar",
+    "planner.neighborhood": 8,
+    "planner.heuristic": "diagonal",
+    "planner.heuristic_weight": 1.0,
+    "planner.start_search_radius": 1.0,
+    "planner.goal_search_radius": 0.1,
+    "map.occupied_threshold": 65,
+    "map.allow_unknown_cells": true,
+    "map.unknown_cell_cost_factor": 3.0,
+    "map.safety_margin": 0.7,
+    "map.tracking_error_allowance": 0.1,
+    "map.scan_overlay_enabled": true,
+    "map.scan_overlay_max_range": 4.0,
+    "smoothing.mode": "until_converged",
+    "smoothing.max_iterations": 50,
+    "path_following.max_speed": 0.6,
+    "path_following.min_speed": 0.05,
+    "path_following.approach_gain": 0.8,
+    "path_following.lookahead_distance": 0.5,
+    "path_following.corner_angle_threshold": 0.35,
+    "path_following.corner_switch_distance": 0.1,
+    "waypoint.acceptance_tolerance": 0.2,
+    "waypoint.settle_time": 1.0,
+    "waypoint.hold_time": 1.0,
+    "obstacle_detection.critical_distance": 0.5,
+    "obstacle_detection.stop_distance_ahead": 1.15,
+    "obstacle_detection.heading_sector_half_angle": 0.35,
+    "obstacle_detection.goal_clearance": 0.5,
+    "obstacle_detection.near_stop_distance": 0.7,
+    "obstacle_detection.near_sector_half_angle": 1.2,
+    "obstacle_detection.path_corridor_half_width": 0.7,
+    "flight.takeoff_altitude": 2.0,
+    "flight.takeoff_reached_ratio": 0.9,
+    "flight.altitude_hold_gain": 0.5,
+    "flight.max_vertical_speed": 0.3,
+    "flight.min_flight_height": 1.0,
+    "flight.guided_mode": 4,
+    "flight.land_mode": 9,
+    "timeouts.system_ready": 120.0,
+    "timeouts.takeoff": 40.0,
+    "timeouts.leg": 120.0,
+    "timeouts.mission": 900.0,
+    "timeouts.replan": 15.0,
+    "timeouts.landing": 60.0,
+    "service_calls.call_timeout": 5.0,
+    "service_calls.retry_delay": 1.0,
+    "service_calls.max_attempts": 3,
+    "service_calls.prearm_max_attempts": 60,
+    "replanning.retry_delay": 1.0,
+    "replanning.path_check_period": 0.5,
+    "replanning.skip_blocked_waypoint_after": 2.0,
+    "data_freshness.odometry": 1.0,
+    "data_freshness.scan": 1.0,
+    "data_freshness.map": 5.0,
+    "data_freshness.tf": 1.0,
+    "data_freshness.vehicle_status": 2.0,
+    "readiness.required_nodes": [
+      "planner",
+      "path_follower",
+      "safety_monitor",
+      "mission_logger",
+      "cartographer_node",
+      "cartographer_occupancy_grid_node"
+    ],
+    "readiness.node_output_topics": [
+      "planner=/planner/reports",
+      "path_follower=/path_follower/events",
+      "safety_monitor=/safety/status",
+      "mission_logger=/mission_logger/run_directory",
+      "cartographer_node=/submap_list",
+      "cartographer_occupancy_grid_node=/map"
+    ],
+    "rates.control": 10.0,
+    "rates.safety": 10.0,
+    "rates.telemetry": 5.0,
+    "metrics.min_turn_angle": 0.05,
+    "metrics.min_travel_step": 0.02,
+    "logging.output_root": "experiments",
+    "logging.finish_delay": 2.0,
+    "frames.map": "map",
+    "frames.base_link": "base_link",
+    "frames.command_reference": "odom",
+    "frames.command_frame_id": "map",
+    "frames.height_reference": "odom",
+    "topics.vehicle_status": "/ap/v1/status",
+    "topics.velocity_command": "/ap/v1/cmd_vel",
+    "topics.odometry": "/odometry",
+    "topics.scan": "/sensor_relay/scan",
+    "topics.map": "/map",
+    "topics.mission_state": "/mission/state",
+    "topics.mission_goal": "/mission/goal",
+    "topics.mission_events": "/mission/events",
+    "topics.planned_path": "/planner/path",
+    "topics.plan_reports": "/planner/reports",
+    "topics.safety_events": "/safety/events",
+    "topics.safety_status": "/safety/status",
+    "topics.follower_events": "/path_follower/events",
+    "topics.scenario_events": "/scenario/events",
+    "topics.run_directory": "/mission_logger/run_directory",
+    "services.prearm_check": "/ap/v1/prearm_check",
+    "services.mode_switch": "/ap/v1/mode_switch",
+    "services.arm_motors": "/ap/v1/arm_motors",
+    "services.takeoff": "/ap/v1/experimental/takeoff",
+    "sensor_dropout.names": [
+      "scan"
+    ],
+    "sensor_dropout.input_topics": [
+      "/scan"
+    ],
+    "sensor_dropout.output_topics": [
+      "/sensor_relay/scan"
+    ],
+    "sensor_dropout.message_types": [
+      "sensor_msgs/msg/LaserScan"
+    ],
+    "sensor_dropout.trigger": [
+      "following"
+    ],
+    "sensor_dropout.trigger_leg": [
+      2
+    ],
+    "sensor_dropout.trigger_delay": [
+      2.0
+    ],
+    "sensor_dropout.duration": [
+      0.0
+    ],
+    "scenario_overrides.source": "none"
+  }
+}

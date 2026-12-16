@@ -1,0 +1,4670 @@
+{
+ "main_runs": [
+  {
+   "scenario": "t1_readiness",
+   "code": "T1",
+   "run": "20261216_022430",
+   "variant": "default",
+   "plans": [],
+   "targets": [],
+   "obstacles": [],
+   "ready_for_mission": true,
+   "tolerance_m": 0.2,
+   "obstacle_world": null,
+   "final_state": "completed",
+   "reason": "readiness check passed, flight not requested",
+   "result": "success",
+   "waypoints_reached": 0,
+   "error_mean_m": null,
+   "error_max_m": null,
+   "planned_length_m": 0.0,
+   "travelled_m": 0.0,
+   "planning_time_ms": 0,
+   "expanded_cells": 0,
+   "replans": 0,
+   "straight_moves": 0,
+   "diagonal_moves": 0,
+   "turns": 0,
+   "duration_s": null,
+   "min_lidar_m": null,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": null,
+   "commands_after_landing_s": null,
+   "error_p1_m": null,
+   "error_p2_m": null,
+   "error_p3_m": null,
+   "error_p4_m": null,
+   "error_p5_m": null
+  },
+  {
+   "scenario": "t2_route",
+   "code": "T2",
+   "run": "20261216_022618",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 16.941886002314277,
+     "search_time_ms": 3.959939000196755,
+     "expanded_cells": 288,
+     "path_length_m": 4.695639571892959
+    },
+    {
+     "request_id": 30200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 37.49633299958077,
+     "search_time_ms": 4.140389999520266,
+     "expanded_cells": 190,
+     "path_length_m": 2.692184465684427
+    },
+    {
+     "request_id": 37200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 13.502986999810673,
+     "search_time_ms": 2.015660000324715,
+     "expanded_cells": 165,
+     "path_length_m": 1.4269350620756658
+    },
+    {
+     "request_id": 42400000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.28448599917465,
+     "search_time_ms": 1.5486910015169997,
+     "expanded_cells": 123,
+     "path_length_m": 2.376013315440447
+    },
+    {
+     "request_id": 49000000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 16.66559600198525,
+     "search_time_ms": 2.7646919988910668,
+     "expanded_cells": 217,
+     "path_length_m": 2.041668041163332
+    }
+   ],
+   "targets": [
+    [
+     -4.582802753970018,
+     -0.7852096401037063
+    ],
+    [
+     -6.982802753970018,
+     0.41479035989629376
+    ],
+    [
+     -8.182802753970018,
+     1.1147903598962938
+    ],
+    [
+     -6.382802753970019,
+     -0.48520964010370626
+    ],
+    [
+     -4.582802753970018,
+     -1.3852096401037062
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": null,
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.07082363674287431,
+   "error_max_m": 0.0878909517012501,
+   "planned_length_m": 13.232440456256832,
+   "travelled_m": 13.143058389321515,
+   "planning_time_ms": 102.89128800286562,
+   "expanded_cells": 983,
+   "replans": 0,
+   "straight_moves": 133,
+   "diagonal_moves": 104,
+   "turns": 1,
+   "duration_s": 47.2,
+   "min_lidar_m": 0.9225146770477295,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 54.901,
+   "commands_after_landing_s": 0.003999999999997783,
+   "error_p1_m": 0.06871754778041898,
+   "error_p2_m": 0.07574538856965145,
+   "error_p3_m": 0.0878909517012501,
+   "error_p4_m": 0.0601149462623167,
+   "error_p5_m": 0.061649349400734334
+  },
+  {
+   "scenario": "t2_route",
+   "code": "T2",
+   "run": "20261216_023206",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 63.80712200189009,
+     "search_time_ms": 30.947655002819374,
+     "expanded_cells": 288,
+     "path_length_m": 4.696614865252185
+    },
+    {
+     "request_id": 29700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 37.81328100012615,
+     "search_time_ms": 1.8689040007302538,
+     "expanded_cells": 138,
+     "path_length_m": 2.6909468522602324
+    },
+    {
+     "request_id": 36700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 23.86856299926876,
+     "search_time_ms": 2.213364001363516,
+     "expanded_cells": 180,
+     "path_length_m": 1.409807432384694
+    },
+    {
+     "request_id": 41700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 37.450424999406096,
+     "search_time_ms": 2.4145210009010043,
+     "expanded_cells": 123,
+     "path_length_m": 2.3790811256103215
+    },
+    {
+     "request_id": 48300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 40.41855299874442,
+     "search_time_ms": 2.7159310011484195,
+     "expanded_cells": 201,
+     "path_length_m": 2.0271856427578245
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": null,
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.06816874668055811,
+   "error_max_m": 0.09396959030655398,
+   "planned_length_m": 13.203635918265258,
+   "travelled_m": 13.088431491639813,
+   "planning_time_ms": 203.35794399943552,
+   "expanded_cells": 930,
+   "replans": 0,
+   "straight_moves": 134,
+   "diagonal_moves": 103,
+   "turns": 1,
+   "duration_s": 46.900000000000006,
+   "min_lidar_m": 0.9175293445587158,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 54.2,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.07876461175735369,
+   "error_p2_m": 0.05918394336159206,
+   "error_p3_m": 0.09396959030655398,
+   "error_p4_m": 0.05213184641398517,
+   "error_p5_m": 0.056793741563305675
+  },
+  {
+   "scenario": "t2_route",
+   "code": "T2",
+   "run": "20261216_023743",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 16.68262000021059,
+     "search_time_ms": 5.467012000735849,
+     "expanded_cells": 446,
+     "path_length_m": 4.760068817731927
+    },
+    {
+     "request_id": 31100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 38.6822000000393,
+     "search_time_ms": 2.557070998591371,
+     "expanded_cells": 190,
+     "path_length_m": 2.698596776627996
+    },
+    {
+     "request_id": 38100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 14.063589998841053,
+     "search_time_ms": 2.2262230013438966,
+     "expanded_cells": 180,
+     "path_length_m": 1.425133492504093
+    },
+    {
+     "request_id": 43000000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 12.95885299987276,
+     "search_time_ms": 1.432164997822838,
+     "expanded_cells": 112,
+     "path_length_m": 2.3705578443710316
+    },
+    {
+     "request_id": 49600000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 20.88216999982251,
+     "search_time_ms": 3.1729629990877584,
+     "expanded_cells": 201,
+     "path_length_m": 2.0219917633345763
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": null,
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.06298706406922197,
+   "error_max_m": 0.09618889721549694,
+   "planned_length_m": 13.276348694569624,
+   "travelled_m": 13.163132250131584,
+   "planning_time_ms": 103.26943299878621,
+   "expanded_cells": 1129,
+   "replans": 0,
+   "straight_moves": 133,
+   "diagonal_moves": 103,
+   "turns": 1,
+   "duration_s": 48.3,
+   "min_lidar_m": 0.983750581741333,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 55.5,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.05158615362027235,
+   "error_p2_m": 0.05580056416906232,
+   "error_p3_m": 0.09618889721549694,
+   "error_p4_m": 0.05281758170750995,
+   "error_p5_m": 0.05854212363376833
+  },
+  {
+   "scenario": "t3_static_obstacle",
+   "code": "T3",
+   "run": "20261216_024255",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19800000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 49.47922899737023,
+     "search_time_ms": 14.670161999674747,
+     "expanded_cells": 1034,
+     "path_length_m": 5.296937689568528
+    },
+    {
+     "request_id": 22100000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 42.564414001390105,
+     "search_time_ms": 5.7385979998798575,
+     "expanded_cells": 477,
+     "path_length_m": 4.593973902865148
+    },
+    {
+     "request_id": 24600000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 14.299979000497842,
+     "search_time_ms": 4.763181001180783,
+     "expanded_cells": 207,
+     "path_length_m": 3.864934781742332
+    },
+    {
+     "request_id": 35400000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.896730998676503,
+     "search_time_ms": 3.401029000087874,
+     "expanded_cells": 288,
+     "path_length_m": 2.707835539919402
+    },
+    {
+     "request_id": 42400000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.495383999223122,
+     "search_time_ms": 2.099501998600317,
+     "expanded_cells": 176,
+     "path_length_m": 1.4306611992408118
+    },
+    {
+     "request_id": 47300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 14.434291002544342,
+     "search_time_ms": 1.5206089992716443,
+     "expanded_cells": 115,
+     "path_length_m": 2.3529703882981114
+    },
+    {
+     "request_id": 53701000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 53.95222899824148,
+     "search_time_ms": 9.5607929979451,
+     "expanded_cells": 217,
+     "path_length_m": 2.049987348383503
+    }
+   ],
+   "targets": [
+    [
+     -4.583339875806937,
+     -0.8159112595890368
+    ],
+    [
+     -6.983339875806937,
+     0.3840887404109633
+    ],
+    [
+     -8.183339875806936,
+     1.0840887404109634
+    ],
+    [
+     -6.3833398758069375,
+     -0.5159112595890367
+    ],
+    [
+     -4.583339875806937,
+     -1.4159112595890366
+    ]
+   ],
+   "obstacles": [
+    {
+     "name": "t3_box",
+     "requested_time": 6.4,
+     "footprint_map": [
+      [
+       -2.3978111687098034,
+       -0.6489326444430412
+      ],
+      [
+       -1.797578303482684,
+       -0.048699779215920946
+      ]
+     ],
+     "first_on_map_time": 7.500000000000001,
+     "map_delay_s": 1.1000000000000005,
+     "max_occupied_fraction": 0.3958333333333333
+    }
+   ],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": "(6.3; 1.45)",
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.07361773668977385,
+   "error_max_m": 0.10532098462496578,
+   "planned_length_m": 13.838392165410356,
+   "travelled_m": 13.651922056535641,
+   "planning_time_ms": 209.12225699794362,
+   "expanded_cells": 2514,
+   "replans": 2,
+   "straight_moves": 108,
+   "diagonal_moves": 130,
+   "turns": 3,
+   "duration_s": 52.0,
+   "min_lidar_m": 0.7737390995025635,
+   "obstacle_on_map_delay_s": 1.1000000000000005,
+   "obstacle_to_stop_s": 14.6,
+   "landing_started_s": 59.800000000000004,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.06628942369044304,
+   "error_p2_m": 0.07976779320567781,
+   "error_p3_m": 0.10532098462496578,
+   "error_p4_m": 0.06469159600760407,
+   "error_p5_m": 0.05201888592017856
+  },
+  {
+   "scenario": "t3_static_obstacle",
+   "code": "T3",
+   "run": "20261216_024821",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19400000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 27.94698100115056,
+     "search_time_ms": 17.465844000980724,
+     "expanded_cells": 1034,
+     "path_length_m": 5.297276419864027
+    },
+    {
+     "request_id": 21600000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 22.529548001330113,
+     "search_time_ms": 6.132114998763427,
+     "expanded_cells": 503,
+     "path_length_m": 4.656715711078688
+    },
+    {
+     "request_id": 24100000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 13.527826999052195,
+     "search_time_ms": 2.918494999903487,
+     "expanded_cells": 239,
+     "path_length_m": 3.914255107408282
+    },
+    {
+     "request_id": 26600000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 13.366275001317263,
+     "search_time_ms": 1.553758997033583,
+     "expanded_cells": 101,
+     "path_length_m": 3.391233676897897
+    },
+    {
+     "request_id": 35300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 14.204300001438241,
+     "search_time_ms": 2.5310030032414943,
+     "expanded_cells": 180,
+     "path_length_m": 2.7105592715523374
+    },
+    {
+     "request_id": 42400000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 13.904224000725662,
+     "search_time_ms": 2.2712690006301273,
+     "expanded_cells": 180,
+     "path_length_m": 1.4161297045754058
+    },
+    {
+     "request_id": 47300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 37.37477400136413,
+     "search_time_ms": 1.5374839967989828,
+     "expanded_cells": 112,
+     "path_length_m": 2.3864358332689872
+    },
+    {
+     "request_id": 53900000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 66.8144029987161,
+     "search_time_ms": 26.150624002184486,
+     "expanded_cells": 201,
+     "path_length_m": 2.0312624264898487
+    }
+   ],
+   "targets": [
+    [
+     -4.583322695693006,
+     -0.8159438795756848
+    ],
+    [
+     -6.983322695693007,
+     0.38405612042431525
+    ],
+    [
+     -8.183322695693006,
+     1.0840561204243153
+    ],
+    [
+     -6.383322695693007,
+     -0.5159438795756848
+    ],
+    [
+     -4.583322695693006,
+     -1.4159438795756847
+    ]
+   ],
+   "obstacles": [
+    {
+     "name": "t3_box",
+     "requested_time": 6.2,
+     "footprint_map": [
+      [
+       -2.39999999999975,
+       -0.6500000000000001
+      ],
+      [
+       -1.7999999999997502,
+       -0.050000000000000044
+      ]
+     ],
+     "first_on_map_time": 7.500000000000001,
+     "map_delay_s": 1.3000000000000007,
+     "max_occupied_fraction": 0.3958333333333333
+    }
+   ],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": "(6.3; 1.45)",
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.06760206812095287,
+   "error_max_m": 0.09636185969493882,
+   "planned_length_m": 13.841663655750605,
+   "travelled_m": 13.805079623398916,
+   "planning_time_ms": 209.66833200509427,
+   "expanded_cells": 2550,
+   "replans": 3,
+   "straight_moves": 109,
+   "diagonal_moves": 129,
+   "turns": 3,
+   "duration_s": 52.4,
+   "min_lidar_m": 0.8030659556388855,
+   "obstacle_on_map_delay_s": 1.3000000000000007,
+   "obstacle_to_stop_s": 14.3,
+   "landing_started_s": 59.800000000000004,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.05991472073539341,
+   "error_p2_m": 0.06059231463160818,
+   "error_p3_m": 0.09636185969493882,
+   "error_p4_m": 0.05644719460502632,
+   "error_p5_m": 0.06469425093779763
+  },
+  {
+   "scenario": "t3_static_obstacle",
+   "code": "T3",
+   "run": "20261216_025343",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19800000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 24.184510999475606,
+     "search_time_ms": 13.7145260014222,
+     "expanded_cells": 1034,
+     "path_length_m": 5.297894944527301
+    },
+    {
+     "request_id": 22600000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 15.993148001143709,
+     "search_time_ms": 4.564359001960838,
+     "expanded_cells": 393,
+     "path_length_m": 4.325104976774144
+    },
+    {
+     "request_id": 24600000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 34.27425200061407,
+     "search_time_ms": 3.2855179997568484,
+     "expanded_cells": 149,
+     "path_length_m": 3.80386078752551
+    },
+    {
+     "request_id": 37100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.129736999369925,
+     "search_time_ms": 2.3205270008475054,
+     "expanded_cells": 190,
+     "path_length_m": 2.702425705799625
+    },
+    {
+     "request_id": 44100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 45.094678996974835,
+     "search_time_ms": 2.2312229993985966,
+     "expanded_cells": 180,
+     "path_length_m": 1.4097210628244918
+    },
+    {
+     "request_id": 48900000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 21.928418002062244,
+     "search_time_ms": 1.6190420028578956,
+     "expanded_cells": 112,
+     "path_length_m": 2.371663432235396
+    },
+    {
+     "request_id": 55400000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 19.064250998781063,
+     "search_time_ms": 3.274324000813067,
+     "expanded_cells": 217,
+     "path_length_m": 2.046459127199908
+    }
+   ],
+   "targets": [
+    [
+     -4.583339875806937,
+     -0.8159112595890368
+    ],
+    [
+     -6.983339875806937,
+     0.3840887404109633
+    ],
+    [
+     -8.183339875806936,
+     1.0840887404109634
+    ],
+    [
+     -6.3833398758069375,
+     -0.5159112595890367
+    ],
+    [
+     -4.583339875806937,
+     -1.4159112595890366
+    ]
+   ],
+   "obstacles": [
+    {
+     "name": "t3_box",
+     "requested_time": 6.6000000000000005,
+     "footprint_map": [
+      [
+       -2.3978111687098034,
+       -0.6489326444430412
+      ],
+      [
+       -1.797578303482684,
+       -0.048699779215920946
+      ]
+     ],
+     "first_on_map_time": 7.62,
+     "map_delay_s": 1.0199999999999996,
+     "max_occupied_fraction": 0.4166666666666667
+    }
+   ],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": "(6.3; 1.45)",
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.07196145226755891,
+   "error_max_m": 0.10167921108181416,
+   "planned_length_m": 13.828164272586722,
+   "travelled_m": 13.733987971926032,
+   "planning_time_ms": 175.66899599842145,
+   "expanded_cells": 2275,
+   "replans": 2,
+   "straight_moves": 109,
+   "diagonal_moves": 129,
+   "turns": 3,
+   "duration_s": 53.50000000000001,
+   "min_lidar_m": 0.8346326351165771,
+   "obstacle_on_map_delay_s": 1.0199999999999996,
+   "obstacle_to_stop_s": 14.899999999999999,
+   "landing_started_s": 61.300000000000004,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.06793139434277054,
+   "error_p2_m": 0.06669294154089762,
+   "error_p3_m": 0.10167921108181416,
+   "error_p4_m": 0.06392075970656468,
+   "error_p5_m": 0.059582954665747576
+  },
+  {
+   "scenario": "t4_dynamic_obstacle",
+   "code": "T4",
+   "run": "20261216_025909",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 40.038408998952946,
+     "search_time_ms": 4.282368998246966,
+     "expanded_cells": 288,
+     "path_length_m": 4.695744917388421
+    },
+    {
+     "request_id": 22600000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 30.260516999987885,
+     "search_time_ms": 13.043439998000395,
+     "expanded_cells": 929,
+     "path_length_m": 4.72250646727591
+    },
+    {
+     "request_id": 25100000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 15.197122000245145,
+     "search_time_ms": 3.255863000958925,
+     "expanded_cells": 252,
+     "path_length_m": 4.014783933866823
+    },
+    {
+     "request_id": 38400000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 37.39017100087949,
+     "search_time_ms": 2.310713000042597,
+     "expanded_cells": 190,
+     "path_length_m": 2.703853486170926
+    },
+    {
+     "request_id": 45500000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.16497099873959,
+     "search_time_ms": 2.000514999963343,
+     "expanded_cells": 165,
+     "path_length_m": 1.4070028866430488
+    },
+    {
+     "request_id": 50500000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.107434999663383,
+     "search_time_ms": 1.5884799977357034,
+     "expanded_cells": 123,
+     "path_length_m": 2.3910537886429433
+    },
+    {
+     "request_id": 57100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.435346999467583,
+     "search_time_ms": 3.723496000020532,
+     "expanded_cells": 300,
+     "path_length_m": 2.0323168080243454
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [
+    {
+     "name": "t4_box",
+     "requested_time": 20.8,
+     "footprint_map": [
+      [
+       -2.4499999999997497,
+       -0.8500000000000001
+      ],
+      [
+       -1.9499999999997497,
+       -0.3500000000000001
+      ]
+     ],
+     "first_on_map_time": 25.180000000000003,
+     "map_delay_s": 4.380000000000003,
+     "max_occupied_fraction": 0.36
+    }
+   ],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": "(6.2; 1.2)",
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.06497955736687742,
+   "error_max_m": 0.09168151673054067,
+   "planned_length_m": 13.229971886869686,
+   "travelled_m": 14.300069005479925,
+   "planning_time_ms": 171.59397199793602,
+   "expanded_cells": 2247,
+   "replans": 2,
+   "straight_moves": 131,
+   "diagonal_moves": 105,
+   "turns": 1,
+   "duration_s": 55.30000000000001,
+   "min_lidar_m": 0.7727043032646179,
+   "obstacle_on_map_delay_s": 4.380000000000003,
+   "obstacle_to_stop_s": 0.6999999999999993,
+   "landing_started_s": 63.00000000000001,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.060487512043409596,
+   "error_p2_m": 0.062739724456776,
+   "error_p3_m": 0.09168151673054067,
+   "error_p4_m": 0.050398211829082905,
+   "error_p5_m": 0.059590821774577925
+  },
+  {
+   "scenario": "t4_dynamic_obstacle",
+   "code": "T4",
+   "run": "20261216_030435",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19500000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.028101002826588,
+     "search_time_ms": 4.175303001829889,
+     "expanded_cells": 288,
+     "path_length_m": 4.696995947849156
+    },
+    {
+     "request_id": 22100000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 28.289067002333468,
+     "search_time_ms": 15.899177000392228,
+     "expanded_cells": 1055,
+     "path_length_m": 4.792936761298405
+    },
+    {
+     "request_id": 24600000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 14.033785999345127,
+     "search_time_ms": 3.611324998928467,
+     "expanded_cells": 280,
+     "path_length_m": 4.099217528307903
+    },
+    {
+     "request_id": 38200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.4143939986825,
+     "search_time_ms": 2.530944999307394,
+     "expanded_cells": 190,
+     "path_length_m": 2.6852923704882508
+    },
+    {
+     "request_id": 45200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 19.762932999583427,
+     "search_time_ms": 2.2676049993606284,
+     "expanded_cells": 165,
+     "path_length_m": 1.4043093948046417
+    },
+    {
+     "request_id": 50100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 16.371227000490762,
+     "search_time_ms": 1.977569998416584,
+     "expanded_cells": 115,
+     "path_length_m": 2.3725630217241935
+    },
+    {
+     "request_id": 56800000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.286020000232384,
+     "search_time_ms": 2.8523719993245322,
+     "expanded_cells": 201,
+     "path_length_m": 2.029978386410938
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [
+    {
+     "name": "t4_box",
+     "requested_time": 20.6,
+     "footprint_map": [
+      [
+       -2.4499999999997497,
+       -0.8500000000000001
+      ],
+      [
+       -1.9499999999997497,
+       -0.3500000000000001
+      ]
+     ],
+     "first_on_map_time": 24.805000000000003,
+     "map_delay_s": 4.205000000000002,
+     "max_occupied_fraction": 0.32
+    }
+   ],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": "(6.2; 1.2)",
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.06435489500292678,
+   "error_max_m": 0.08944431137772618,
+   "planned_length_m": 13.189139121277181,
+   "travelled_m": 14.17382840209229,
+   "planning_time_ms": 130.18552800349426,
+   "expanded_cells": 2294,
+   "replans": 2,
+   "straight_moves": 132,
+   "diagonal_moves": 103,
+   "turns": 1,
+   "duration_s": 55.30000000000001,
+   "min_lidar_m": 0.792397141456604,
+   "obstacle_on_map_delay_s": 4.205000000000002,
+   "obstacle_to_stop_s": 0.3999999999999986,
+   "landing_started_s": 62.701,
+   "commands_after_landing_s": 0.006000000000000227,
+   "error_p1_m": 0.06246307354913841,
+   "error_p2_m": 0.05810957260412584,
+   "error_p3_m": 0.08944431137772618,
+   "error_p4_m": 0.04966052405609363,
+   "error_p5_m": 0.062096993427549846
+  },
+  {
+   "scenario": "t4_dynamic_obstacle",
+   "code": "T4",
+   "run": "20261216_030951",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 24.542949999158736,
+     "search_time_ms": 6.52865899974131,
+     "expanded_cells": 330,
+     "path_length_m": 4.706510956362415
+    },
+    {
+     "request_id": 22100000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 25.81583699793555,
+     "search_time_ms": 13.562152998929378,
+     "expanded_cells": 929,
+     "path_length_m": 4.709079102026038
+    },
+    {
+     "request_id": 24100000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 16.129200001159916,
+     "search_time_ms": 5.1763720002782065,
+     "expanded_cells": 408,
+     "path_length_m": 4.217206167366163
+    },
+    {
+     "request_id": 26600000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 13.82522899803007,
+     "search_time_ms": 3.364649001014186,
+     "expanded_cells": 240,
+     "path_length_m": 3.942291559847738
+    },
+    {
+     "request_id": 39000000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 23.50989399928949,
+     "search_time_ms": 4.214067997963866,
+     "expanded_cells": 288,
+     "path_length_m": 2.694007286932891
+    },
+    {
+     "request_id": 46200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 17.463148000388173,
+     "search_time_ms": 2.286275997903431,
+     "expanded_cells": 165,
+     "path_length_m": 1.386616620500769
+    },
+    {
+     "request_id": 51200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 21.645974997227313,
+     "search_time_ms": 1.869162999355467,
+     "expanded_cells": 123,
+     "path_length_m": 2.38835741646359
+    },
+    {
+     "request_id": 57801000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 24.718240998481633,
+     "search_time_ms": 3.6800390007556416,
+     "expanded_cells": 217,
+     "path_length_m": 2.0269349564119823
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [
+    {
+     "name": "t4_box",
+     "requested_time": 20.3,
+     "footprint_map": [
+      [
+       -2.4499999999997497,
+       -0.8500000000000001
+      ],
+      [
+       -1.9499999999997497,
+       -0.3500000000000001
+      ]
+     ],
+     "first_on_map_time": 26.903000000000002,
+     "map_delay_s": 6.6030000000000015,
+     "max_occupied_fraction": 0.23
+    }
+   ],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": "(6.2; 1.2)",
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.06289550672508189,
+   "error_max_m": 0.08815537470182448,
+   "planned_length_m": 13.202427236671646,
+   "travelled_m": 14.232754597332876,
+   "planning_time_ms": 167.65047399167088,
+   "expanded_cells": 2700,
+   "replans": 3,
+   "straight_moves": 131,
+   "diagonal_moves": 106,
+   "turns": 1,
+   "duration_s": 56.60000000000001,
+   "min_lidar_m": 0.7743967175483704,
+   "obstacle_on_map_delay_s": 6.6030000000000015,
+   "obstacle_to_stop_s": 0.6999999999999993,
+   "landing_started_s": 63.800000000000004,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.05964145502653831,
+   "error_p2_m": 0.05777623088759172,
+   "error_p3_m": 0.08815537470182448,
+   "error_p4_m": 0.0533229514667958,
+   "error_p5_m": 0.05558152154265915
+  },
+  {
+   "scenario": "t4_dynamic_obstacle",
+   "code": "T4",
+   "run": "20261216_031513",
+   "variant": "custom (6.6; 1.3)",
+   "plans": [
+    {
+     "request_id": 19800000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 14.721824001753703,
+     "search_time_ms": 4.088293000677368,
+     "expanded_cells": 288,
+     "path_length_m": 4.696575272755933
+    },
+    {
+     "request_id": 22400000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 22.014120997482678,
+     "search_time_ms": 11.04016699900967,
+     "expanded_cells": 770,
+     "path_length_m": 5.112248797914225
+    },
+    {
+     "request_id": 25100000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 13.324183000804624,
+     "search_time_ms": 3.457761999015929,
+     "expanded_cells": 279,
+     "path_length_m": 4.472660350754245
+    },
+    {
+     "request_id": 37500000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.654202998121036,
+     "search_time_ms": 2.739391002251068,
+     "expanded_cells": 190,
+     "path_length_m": 2.712520197259653
+    },
+    {
+     "request_id": 44500000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.907189998571994,
+     "search_time_ms": 2.2452519988291897,
+     "expanded_cells": 165,
+     "path_length_m": 1.413307396471563
+    },
+    {
+     "request_id": 49500000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 16.19987500089337,
+     "search_time_ms": 2.0785420019819867,
+     "expanded_cells": 115,
+     "path_length_m": 2.3593138270360208
+    },
+    {
+     "request_id": 56100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 17.433599001378752,
+     "search_time_ms": 4.165815000305884,
+     "expanded_cells": 300,
+     "path_length_m": 2.026550799222725
+    }
+   ],
+   "targets": [
+    [
+     -4.5828182102933415,
+     -0.7852110032941848
+    ],
+    [
+     -6.982818210293342,
+     0.41478899670581526
+    ],
+    [
+     -8.182818210293341,
+     1.1147889967058153
+    ],
+    [
+     -6.382818210293342,
+     -0.48521100329418476
+    ],
+    [
+     -4.5828182102933415,
+     -1.3852110032941847
+    ]
+   ],
+   "obstacles": [
+    {
+     "name": "t4_box",
+     "requested_time": 20.900000000000002,
+     "footprint_map": [
+      [
+       -2.0478500134855357,
+       -0.7490296829225229
+      ],
+      [
+       -1.5476559591296022,
+       -0.24883562856658936
+      ]
+     ],
+     "first_on_map_time": 24.725,
+     "map_delay_s": 3.8249999999999993,
+     "max_occupied_fraction": 0.31
+    }
+   ],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": "(6.6; 1.3)",
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.06276526186040567,
+   "error_max_m": 0.09877090671585753,
+   "planned_length_m": 13.208267492745895,
+   "travelled_m": 14.406722239233636,
+   "planning_time_ms": 118.25499499900616,
+   "expanded_cells": 2107,
+   "replans": 2,
+   "straight_moves": 131,
+   "diagonal_moves": 104,
+   "turns": 1,
+   "duration_s": 54.40000000000001,
+   "min_lidar_m": 0.6716750264167786,
+   "obstacle_on_map_delay_s": 3.8249999999999993,
+   "obstacle_to_stop_s": 0.3999999999999986,
+   "landing_started_s": 62.1,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.06185172032619244,
+   "error_p2_m": 0.057104401602274715,
+   "error_p3_m": 0.09877090671585753,
+   "error_p4_m": 0.05528529568092939,
+   "error_p5_m": 0.04081398497677426
+  },
+  {
+   "scenario": "t4_dynamic_obstacle",
+   "code": "T4",
+   "run": "20261216_032033",
+   "variant": "custom (7.4; 1.05)",
+   "plans": [
+    {
+     "request_id": 19100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 14.528333002090221,
+     "search_time_ms": 4.009999000118114,
+     "expanded_cells": 288,
+     "path_length_m": 4.694839279397359
+    },
+    {
+     "request_id": 21700000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 16.936267998971744,
+     "search_time_ms": 3.4246920004079584,
+     "expanded_cells": 225,
+     "path_length_m": 5.186928180150299
+    },
+    {
+     "request_id": 25100000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 14.215546998457285,
+     "search_time_ms": 3.0260029998316895,
+     "expanded_cells": 227,
+     "path_length_m": 4.639017986538754
+    },
+    {
+     "request_id": 38500000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 14.75847999972757,
+     "search_time_ms": 2.0888510007353034,
+     "expanded_cells": 138,
+     "path_length_m": 2.6832682093345617
+    },
+    {
+     "request_id": 45500000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 20.008206000056816,
+     "search_time_ms": 2.2028460007277317,
+     "expanded_cells": 165,
+     "path_length_m": 1.398677639907101
+    },
+    {
+     "request_id": 50401000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 22.131669000373222,
+     "search_time_ms": 2.0546010018733796,
+     "expanded_cells": 115,
+     "path_length_m": 2.3489615955982686
+    },
+    {
+     "request_id": 56901000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 23.39083200058667,
+     "search_time_ms": 3.149102998577291,
+     "expanded_cells": 201,
+     "path_length_m": 2.024704633789622
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [
+    {
+     "name": "t4_box",
+     "requested_time": 20.200000000000003,
+     "footprint_map": [
+      [
+       -1.2499999999997495,
+       -1.0
+      ],
+      [
+       -0.7499999999997495,
+       -0.5
+      ]
+     ],
+     "first_on_map_time": 27.774,
+     "map_delay_s": 7.573999999999998,
+     "max_occupied_fraction": 0.27
+    }
+   ],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": "(7.4; 1.05)",
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.06165307044451316,
+   "error_max_m": 0.09783461605898161,
+   "planned_length_m": 13.150451358026912,
+   "travelled_m": 14.231243356101045,
+   "planning_time_ms": 125.96933500026353,
+   "expanded_cells": 1359,
+   "replans": 2,
+   "straight_moves": 133,
+   "diagonal_moves": 102,
+   "turns": 1,
+   "duration_s": 55.8,
+   "min_lidar_m": 0.3027555048465729,
+   "obstacle_on_map_delay_s": 7.573999999999998,
+   "obstacle_to_stop_s": 0.3999999999999986,
+   "landing_started_s": 62.901,
+   "commands_after_landing_s": 0.0030000000000001137,
+   "error_p1_m": 0.053329188403745634,
+   "error_p2_m": 0.04789712287087524,
+   "error_p3_m": 0.09783461605898161,
+   "error_p4_m": 0.05663360676635752,
+   "error_p5_m": 0.052570818122605785
+  },
+  {
+   "scenario": "t5_tolerance_010",
+   "code": "T5",
+   "run": "20261216_032554",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.82503999877372,
+     "search_time_ms": 5.634539997117827,
+     "expanded_cells": 288,
+     "path_length_m": 4.670622350009919
+    },
+    {
+     "request_id": 30300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 17.03597300002002,
+     "search_time_ms": 3.456878002907615,
+     "expanded_cells": 225,
+     "path_length_m": 2.6496793156566776
+    },
+    {
+     "request_id": 37901000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 23.806730001524556,
+     "search_time_ms": 2.224799998657545,
+     "expanded_cells": 150,
+     "path_length_m": 1.3654713181681573
+    },
+    {
+     "request_id": 43700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 21.00808500108542,
+     "search_time_ms": 1.8396340019535273,
+     "expanded_cells": 118,
+     "path_length_m": 2.457314442804044
+    },
+    {
+     "request_id": 51200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.724202003184473,
+     "search_time_ms": 3.0292049996205606,
+     "expanded_cells": 190,
+     "path_length_m": 1.9811362061435767
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.1,
+   "obstacle_world": null,
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.016648189440658687,
+   "error_max_m": 0.025927256152464544,
+   "planned_length_m": 13.124223632782375,
+   "travelled_m": 13.274519126116457,
+   "planning_time_ms": 96.40003000458819,
+   "expanded_cells": 971,
+   "replans": 0,
+   "straight_moves": 131,
+   "diagonal_moves": 104,
+   "turns": 0,
+   "duration_s": 50.5,
+   "min_lidar_m": 0.7760161757469177,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 57.601000000000006,
+   "commands_after_landing_s": 0.0030000000000001137,
+   "error_p1_m": 0.019191540924818777,
+   "error_p2_m": 0.025927256152464544,
+   "error_p3_m": 0.005096412152507258,
+   "error_p4_m": 0.01759707094726086,
+   "error_p5_m": 0.015428667026242005
+  },
+  {
+   "scenario": "t5_tolerance_010",
+   "code": "T5",
+   "run": "20261216_033050",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 14.241971999581438,
+     "search_time_ms": 3.9702030007902067,
+     "expanded_cells": 288,
+     "path_length_m": 4.695877205761363
+    },
+    {
+     "request_id": 30700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 21.589418000075966,
+     "search_time_ms": 5.64719999965746,
+     "expanded_cells": 225,
+     "path_length_m": 2.6593805457503
+    },
+    {
+     "request_id": 38300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 14.711399999214336,
+     "search_time_ms": 2.3592580000695307,
+     "expanded_cells": 165,
+     "path_length_m": 1.3641563951342255
+    },
+    {
+     "request_id": 44100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.07779899900197,
+     "search_time_ms": 4.100718000699999,
+     "expanded_cells": 152,
+     "path_length_m": 2.465159058005277
+    },
+    {
+     "request_id": 51200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 21.16505600133678,
+     "search_time_ms": 2.759566999884555,
+     "expanded_cells": 201,
+     "path_length_m": 1.990553617492302
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.1,
+   "obstacle_world": null,
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.016928754715580994,
+   "error_max_m": 0.02578626784055125,
+   "planned_length_m": 13.175126822143469,
+   "travelled_m": 13.331698617755256,
+   "planning_time_ms": 89.78564499921049,
+   "expanded_cells": 1031,
+   "replans": 0,
+   "straight_moves": 132,
+   "diagonal_moves": 104,
+   "turns": 1,
+   "duration_s": 50.10000000000001,
+   "min_lidar_m": 0.9226094484329224,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 57.7,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.0173792750920258,
+   "error_p2_m": 0.02578626784055125,
+   "error_p3_m": 0.005741604257287787,
+   "error_p4_m": 0.023843630364769497,
+   "error_p5_m": 0.011892996023270638
+  },
+  {
+   "scenario": "t5_tolerance_010",
+   "code": "T5",
+   "run": "20261216_033546",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.083139999362174,
+     "search_time_ms": 3.995777999080019,
+     "expanded_cells": 288,
+     "path_length_m": 4.696135306701658
+    },
+    {
+     "request_id": 30500000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 23.3093920032843,
+     "search_time_ms": 3.8619650003965944,
+     "expanded_cells": 225,
+     "path_length_m": 2.654116416967622
+    },
+    {
+     "request_id": 38100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.81890600270708,
+     "search_time_ms": 2.249509001558181,
+     "expanded_cells": 165,
+     "path_length_m": 1.362739122889195
+    },
+    {
+     "request_id": 44000000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.726374000223586,
+     "search_time_ms": 2.0680809975601733,
+     "expanded_cells": 152,
+     "path_length_m": 2.4540152257556054
+    },
+    {
+     "request_id": 51200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 17.012399999657646,
+     "search_time_ms": 2.6196810031251516,
+     "expanded_cells": 201,
+     "path_length_m": 2.005657171893128
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.1,
+   "obstacle_world": null,
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.020205077344791968,
+   "error_max_m": 0.0243005696750751,
+   "planned_length_m": 13.17266324420721,
+   "travelled_m": 13.297255888430195,
+   "planning_time_ms": 92.95021200523479,
+   "expanded_cells": 1031,
+   "replans": 0,
+   "straight_moves": 132,
+   "diagonal_moves": 104,
+   "turns": 1,
+   "duration_s": 50.4,
+   "min_lidar_m": 0.9211695790290833,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 57.7,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.015260593404303345,
+   "error_p2_m": 0.023762075374957572,
+   "error_p3_m": 0.015755695806207465,
+   "error_p4_m": 0.021946452463416352,
+   "error_p5_m": 0.0243005696750751
+  },
+  {
+   "scenario": "t5_tolerance_020",
+   "code": "T5",
+   "run": "20261216_034037",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 19.52466200236813,
+     "search_time_ms": 5.067211001005489,
+     "expanded_cells": 330,
+     "path_length_m": 4.70534925775755
+    },
+    {
+     "request_id": 29600000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 20.56291000189958,
+     "search_time_ms": 2.4876959978428204,
+     "expanded_cells": 146,
+     "path_length_m": 2.7164163422100565
+    },
+    {
+     "request_id": 36600000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 14.929806002328405,
+     "search_time_ms": 2.1230050006124657,
+     "expanded_cells": 165,
+     "path_length_m": 1.4113497667934816
+    },
+    {
+     "request_id": 41600000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 35.445602999971015,
+     "search_time_ms": 6.493255998066161,
+     "expanded_cells": 112,
+     "path_length_m": 2.3836720077254574
+    },
+    {
+     "request_id": 48200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 61.077158999978565,
+     "search_time_ms": 23.281402001885,
+     "expanded_cells": 217,
+     "path_length_m": 2.040082842199112
+    }
+   ],
+   "targets": [
+    [
+     -4.582739877590431,
+     -0.7851191141754732
+    ],
+    [
+     -6.982739877590431,
+     0.41488088582452687
+    ],
+    [
+     -8.18273987759043,
+     1.114880885824527
+    ],
+    [
+     -6.382739877590431,
+     -0.48511911417547315
+    ],
+    [
+     -4.582739877590431,
+     -1.385119114175473
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": null,
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.06639937656346391,
+   "error_max_m": 0.098294868712065,
+   "planned_length_m": 13.256870216685659,
+   "travelled_m": 13.138416585444336,
+   "planning_time_ms": 151.5401400065457,
+   "expanded_cells": 970,
+   "replans": 0,
+   "straight_moves": 133,
+   "diagonal_moves": 104,
+   "turns": 1,
+   "duration_s": 46.8,
+   "min_lidar_m": 0.9843961596488953,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 54.1,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.06390747218949486,
+   "error_p2_m": 0.05808133352651507,
+   "error_p3_m": 0.098294868712065,
+   "error_p4_m": 0.05478600579114176,
+   "error_p5_m": 0.05692720259810287
+  },
+  {
+   "scenario": "t5_tolerance_020",
+   "code": "T5",
+   "run": "20261216_034508",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.490930000552908,
+     "search_time_ms": 5.841651000082493,
+     "expanded_cells": 288,
+     "path_length_m": 4.696325845719657
+    },
+    {
+     "request_id": 30100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.7339330004761,
+     "search_time_ms": 2.4452549987472594,
+     "expanded_cells": 138,
+     "path_length_m": 2.696591930244425
+    },
+    {
+     "request_id": 37100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.389617998152971,
+     "search_time_ms": 2.3914049997983966,
+     "expanded_cells": 176,
+     "path_length_m": 1.4164697701338684
+    },
+    {
+     "request_id": 42200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 19.15571599965915,
+     "search_time_ms": 2.3559930014016572,
+     "expanded_cells": 112,
+     "path_length_m": 2.3859422689912417
+    },
+    {
+     "request_id": 48700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 65.91708199994173,
+     "search_time_ms": 9.617478001018753,
+     "expanded_cells": 201,
+     "path_length_m": 2.0489176130872906
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": null,
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.07305637929605302,
+   "error_max_m": 0.08247799489493879,
+   "planned_length_m": 13.244247428176482,
+   "travelled_m": 13.109613316686472,
+   "planning_time_ms": 137.68727899878286,
+   "expanded_cells": 915,
+   "replans": 0,
+   "straight_moves": 132,
+   "diagonal_moves": 104,
+   "turns": 1,
+   "duration_s": 46.9,
+   "min_lidar_m": 0.9148998856544495,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 54.501000000000005,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.0809253965935835,
+   "error_p2_m": 0.06348495931730333,
+   "error_p3_m": 0.08247799489493879,
+   "error_p4_m": 0.06172246525827326,
+   "error_p5_m": 0.07667108041616619
+  },
+  {
+   "scenario": "t5_tolerance_020",
+   "code": "T5",
+   "run": "20261216_034949",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.052585000375984,
+     "search_time_ms": 4.325206999055808,
+     "expanded_cells": 288,
+     "path_length_m": 4.6954850847251945
+    },
+    {
+     "request_id": 29500000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 23.29466599985608,
+     "search_time_ms": 7.5534709976636805,
+     "expanded_cells": 138,
+     "path_length_m": 2.6985792163119053
+    },
+    {
+     "request_id": 36600000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 29.740026999206748,
+     "search_time_ms": 3.1626659983885475,
+     "expanded_cells": 180,
+     "path_length_m": 1.4167503666740155
+    },
+    {
+     "request_id": 41500000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 23.468758998205885,
+     "search_time_ms": 2.1414280017779674,
+     "expanded_cells": 112,
+     "path_length_m": 2.3753317095429844
+    },
+    {
+     "request_id": 48000000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 25.30141700117383,
+     "search_time_ms": 2.7462779980851337,
+     "expanded_cells": 201,
+     "path_length_m": 2.033902396962151
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": null,
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.0677570062442907,
+   "error_max_m": 0.09394923568178117,
+   "planned_length_m": 13.220048774216252,
+   "travelled_m": 13.084434783223191,
+   "planning_time_ms": 116.85745399881853,
+   "expanded_cells": 919,
+   "replans": 0,
+   "straight_moves": 133,
+   "diagonal_moves": 103,
+   "turns": 1,
+   "duration_s": 46.69800000000001,
+   "min_lidar_m": 0.9082536697387695,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 53.900000000000006,
+   "commands_after_landing_s": -0.0030000000000001137,
+   "error_p1_m": 0.05943589654939498,
+   "error_p2_m": 0.06212191264772935,
+   "error_p3_m": 0.09394923568178117,
+   "error_p4_m": 0.05962667238522408,
+   "error_p5_m": 0.06365131395732389
+  },
+  {
+   "scenario": "t5_tolerance_040",
+   "code": "T5",
+   "run": "20261216_035432",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19400000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 16.10448700012057,
+     "search_time_ms": 4.295784998248564,
+     "expanded_cells": 288,
+     "path_length_m": 4.694840554104924
+    },
+    {
+     "request_id": 29300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 17.460806000599405,
+     "search_time_ms": 2.396161999058677,
+     "expanded_cells": 161,
+     "path_length_m": 2.748630755770507
+    },
+    {
+     "request_id": 35900000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.675514998292783,
+     "search_time_ms": 2.4287350024678744,
+     "expanded_cells": 176,
+     "path_length_m": 1.4664568105323594
+    },
+    {
+     "request_id": 40300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.1880310010456,
+     "search_time_ms": 1.9697219977388158,
+     "expanded_cells": 108,
+     "path_length_m": 2.293191324532167
+    },
+    {
+     "request_id": 46200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 21.858730000531068,
+     "search_time_ms": 5.68582799678552,
+     "expanded_cells": 303,
+     "path_length_m": 2.088819729218742
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.4,
+   "obstacle_world": null,
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.11699158574914637,
+   "error_max_m": 0.13880866118111623,
+   "planned_length_m": 13.2919391741587,
+   "travelled_m": 12.918583120916596,
+   "planning_time_ms": 89.28756900058943,
+   "expanded_cells": 1036,
+   "replans": 0,
+   "straight_moves": 133,
+   "diagonal_moves": 105,
+   "turns": 1,
+   "duration_s": 44.1,
+   "min_lidar_m": 0.922404944896698,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 51.5,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.11557253785387253,
+   "error_p2_m": 0.10893223579431124,
+   "error_p3_m": 0.13880866118111623,
+   "error_p4_m": 0.12032951880298293,
+   "error_p5_m": 0.10131497511344889
+  },
+  {
+   "scenario": "t5_tolerance_040",
+   "code": "T5",
+   "run": "20261216_035902",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.128315000765724,
+     "search_time_ms": 4.2008570017060265,
+     "expanded_cells": 288,
+     "path_length_m": 4.695264158298202
+    },
+    {
+     "request_id": 29500000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 16.642112997942604,
+     "search_time_ms": 2.631072999065509,
+     "expanded_cells": 180,
+     "path_length_m": 2.742394169410603
+    },
+    {
+     "request_id": 36000000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.944318001857027,
+     "search_time_ms": 2.5469300016993657,
+     "expanded_cells": 192,
+     "path_length_m": 1.4756199239332912
+    },
+    {
+     "request_id": 40400000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 21.546168998611392,
+     "search_time_ms": 1.8122309993486851,
+     "expanded_cells": 108,
+     "path_length_m": 2.2891923993584613
+    },
+    {
+     "request_id": 46200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 19.12562800134765,
+     "search_time_ms": 4.260065001290059,
+     "expanded_cells": 303,
+     "path_length_m": 2.1070555299697045
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792657
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207344
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207344
+    ],
+    [
+     -6.3827802098049276,
+     -0.48516437317926564
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792656
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.4,
+   "obstacle_world": null,
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.12365688493306397,
+   "error_max_m": 0.15069290248714826,
+   "planned_length_m": 13.309526180970261,
+   "travelled_m": 12.840727329659556,
+   "planning_time_ms": 88.3865430005244,
+   "expanded_cells": 1071,
+   "replans": 0,
+   "straight_moves": 133,
+   "diagonal_moves": 105,
+   "turns": 1,
+   "duration_s": 43.8,
+   "min_lidar_m": 0.9140521883964539,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 51.6,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.0921556702710702,
+   "error_p2_m": 0.11183666092909654,
+   "error_p3_m": 0.15069290248714826,
+   "error_p4_m": 0.13425428074320336,
+   "error_p5_m": 0.1293449102348015
+  },
+  {
+   "scenario": "t5_tolerance_040",
+   "code": "T5",
+   "run": "20261216_040334",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 14.978457998950034,
+     "search_time_ms": 4.205483997793635,
+     "expanded_cells": 288,
+     "path_length_m": 4.6982193852608445
+    },
+    {
+     "request_id": 29200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 16.204485997150186,
+     "search_time_ms": 2.263194997794926,
+     "expanded_cells": 146,
+     "path_length_m": 2.7382386338737836
+    },
+    {
+     "request_id": 35800000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.59913899836829,
+     "search_time_ms": 2.469671999278944,
+     "expanded_cells": 180,
+     "path_length_m": 1.456745014081139
+    },
+    {
+     "request_id": 40100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.792947001202265,
+     "search_time_ms": 3.4256460021424573,
+     "expanded_cells": 111,
+     "path_length_m": 2.2749077999693816
+    },
+    {
+     "request_id": 46000000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 27.170120996743208,
+     "search_time_ms": 5.639743998472113,
+     "expanded_cells": 303,
+     "path_length_m": 2.0966664777123123
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.4,
+   "obstacle_world": null,
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.11945745584147648,
+   "error_max_m": 0.15514745201933128,
+   "planned_length_m": 13.264777310897461,
+   "travelled_m": 12.852422922301303,
+   "planning_time_ms": 92.74515099241398,
+   "expanded_cells": 1028,
+   "replans": 0,
+   "straight_moves": 135,
+   "diagonal_moves": 102,
+   "turns": 1,
+   "duration_s": 44.10000000000001,
+   "min_lidar_m": 0.919840931892395,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 51.300000000000004,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.10954061155840054,
+   "error_p2_m": 0.10463784279845074,
+   "error_p3_m": 0.15514745201933128,
+   "error_p4_m": 0.10052230867411822,
+   "error_p5_m": 0.1274390641570816
+  }
+ ],
+ "emergency_runs": [
+  {
+   "scenario": "e1_no_path",
+   "code": "E1",
+   "run": "20261216_040804",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19200000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 147.23155400133692,
+     "search_time_ms": 136.8996210003388,
+     "expanded_cells": 7955,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 20300000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 133.52242800101521,
+     "search_time_ms": 117.63716399946134,
+     "expanded_cells": 7955,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 21400000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 171.00046500127064,
+     "search_time_ms": 158.68614799910574,
+     "expanded_cells": 7964,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 22500000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 138.8440980008454,
+     "search_time_ms": 128.74711800031946,
+     "expanded_cells": 8023,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 23600000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 177.19455800033757,
+     "search_time_ms": 166.68032599773142,
+     "expanded_cells": 7974,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 24700000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 134.80561699907412,
+     "search_time_ms": 121.98200700004236,
+     "expanded_cells": 7983,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 25800000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 130.74017799954163,
+     "search_time_ms": 120.13267200018163,
+     "expanded_cells": 8012,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 26900000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 131.28360599876032,
+     "search_time_ms": 120.95510899962392,
+     "expanded_cells": 8023,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 28000000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 147.06668000144418,
+     "search_time_ms": 133.85218400071608,
+     "expanded_cells": 7963,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 29100000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 133.492588000081,
+     "search_time_ms": 122.22120899969013,
+     "expanded_cells": 7971,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 30200000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 152.027760999772,
+     "search_time_ms": 141.2915229993814,
+     "expanded_cells": 7982,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 31300000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 130.32502699934412,
+     "search_time_ms": 118.33314599789446,
+     "expanded_cells": 7982,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 32400000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 134.79744399955962,
+     "search_time_ms": 119.45852800272405,
+     "expanded_cells": 7998,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 33500000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 131.80235300023924,
+     "search_time_ms": 118.33309700159589,
+     "expanded_cells": 7981,
+     "path_length_m": 0.0
+    }
+   ],
+   "targets": [
+    [
+     -4.620681381564545,
+     -0.8218717984029182
+    ],
+    [
+     -7.020681381564545,
+     0.3781282015970818
+    ],
+    [
+     -8.220681381564544,
+     1.078128201597082
+    ],
+    [
+     -6.420681381564545,
+     -0.5218717984029182
+    ],
+    [
+     -4.620681381564545,
+     -1.421871798402918
+    ]
+   ],
+   "obstacles": [
+    {
+     "name": "e1_bar",
+     "requested_time": 5.800000000000001,
+     "footprint_map": [
+      [
+       -3.59999999999975,
+       -2.9000000000000004
+      ],
+      [
+       -3.1999999999997497,
+       0.30000000000000004
+      ]
+     ],
+     "first_on_map_time": 6.473000000000001,
+     "map_delay_s": 0.673,
+     "max_occupied_fraction": 0.23828125
+    }
+   ],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": "(5.0; 0.5)",
+   "final_state": "failed",
+   "reason": "failsafe landing finished, disarmed",
+   "result": "failure",
+   "waypoints_reached": 0,
+   "error_mean_m": null,
+   "error_max_m": null,
+   "planned_length_m": 0.0,
+   "travelled_m": 0.0,
+   "planning_time_ms": 1994.134357002622,
+   "expanded_cells": 111766,
+   "replans": 0,
+   "straight_moves": 0,
+   "diagonal_moves": 0,
+   "turns": 0,
+   "duration_s": 34.2,
+   "min_lidar_m": 1.497360110282898,
+   "obstacle_on_map_delay_s": 0.673,
+   "obstacle_to_stop_s": 28.500000000000004,
+   "landing_started_s": 34.300000000000004,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": null,
+   "error_p2_m": null,
+   "error_p3_m": null,
+   "error_p4_m": null,
+   "error_p5_m": null,
+   "expected": "failsafe landing after the replanning timeout",
+   "trigger_time_s": 19.201,
+   "reaction_time_s": 15.099000000000004,
+   "safe_state": "yes"
+  },
+  {
+   "scenario": "e1_no_path",
+   "code": "E1",
+   "run": "20261216_112724",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19300000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 139.92252700001018,
+     "search_time_ms": 125.25933400002032,
+     "expanded_cells": 7961,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 20400000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 165.90410500003827,
+     "search_time_ms": 151.71318299996983,
+     "expanded_cells": 7961,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 21500000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 202.8561439999521,
+     "search_time_ms": 176.993594999999,
+     "expanded_cells": 7964,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 22600000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 244.14720300001136,
+     "search_time_ms": 230.35313600001928,
+     "expanded_cells": 8023,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 23700000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 125.15587299998288,
+     "search_time_ms": 114.90396599998576,
+     "expanded_cells": 7973,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 24800000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 169.24436099998275,
+     "search_time_ms": 156.93716699996685,
+     "expanded_cells": 7999,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 25900000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 168.53793300003872,
+     "search_time_ms": 154.99210899997706,
+     "expanded_cells": 8023,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 27000000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 141.13667899999882,
+     "search_time_ms": 124.13343299999724,
+     "expanded_cells": 8014,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 28100000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 309.15353300002835,
+     "search_time_ms": 295.7712539999875,
+     "expanded_cells": 7967,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 29300000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 155.9849490000147,
+     "search_time_ms": 143.69739799997205,
+     "expanded_cells": 7979,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 30400000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 149.57748900002343,
+     "search_time_ms": 134.38946200000146,
+     "expanded_cells": 7983,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 31500000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 147.47800399999278,
+     "search_time_ms": 129.64740099999972,
+     "expanded_cells": 7988,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 32700000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 142.59235100001888,
+     "search_time_ms": 131.17885100001558,
+     "expanded_cells": 8012,
+     "path_length_m": 0.0
+    },
+    {
+     "request_id": 33800000000,
+     "is_replan": false,
+     "success": false,
+     "planning_time_ms": 136.16223900004343,
+     "search_time_ms": 125.58634699996674,
+     "expanded_cells": 7983,
+     "path_length_m": 0.0
+    }
+   ],
+   "targets": [
+    [
+     -4.6206277426752305,
+     -0.8219200165488056
+    ],
+    [
+     -7.020627742675231,
+     0.3780799834511944
+    ],
+    [
+     -8.22062774267523,
+     1.0780799834511945
+    ],
+    [
+     -6.420627742675231,
+     -0.5219200165488056
+    ],
+    [
+     -4.6206277426752305,
+     -1.4219200165488055
+    ]
+   ],
+   "obstacles": [
+    {
+     "name": "e1_bar",
+     "requested_time": 7.1000000000000005,
+     "footprint_map": [
+      [
+       -3.5986844924221106,
+       -2.8983890172428954
+      ],
+      [
+       -3.1974423335825204,
+       0.3017660152802384
+      ]
+     ],
+     "first_on_map_time": 7.604,
+     "map_delay_s": 0.5039999999999996,
+     "max_occupied_fraction": 0.23828125
+    }
+   ],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": "(5.0; 0.5)",
+   "final_state": "failed",
+   "reason": "failsafe landing finished, disarmed",
+   "result": "failure",
+   "waypoints_reached": 0,
+   "error_mean_m": null,
+   "error_max_m": null,
+   "planned_length_m": 0.0,
+   "travelled_m": 0.04012998796909158,
+   "planning_time_ms": 2397.8533900001366,
+   "expanded_cells": 111830,
+   "replans": 0,
+   "straight_moves": 0,
+   "diagonal_moves": 0,
+   "turns": 0,
+   "duration_s": 34.1,
+   "min_lidar_m": 1.4951409101486206,
+   "obstacle_on_map_delay_s": 0.5039999999999996,
+   "obstacle_to_stop_s": 27.200000000000003,
+   "landing_started_s": 34.300000000000004,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": null,
+   "error_p2_m": null,
+   "error_p3_m": null,
+   "error_p4_m": null,
+   "error_p5_m": null,
+   "expected": "failsafe landing after the replanning timeout",
+   "trigger_time_s": 19.309,
+   "reaction_time_s": 14.991000000000003,
+   "safe_state": "yes"
+  },
+  {
+   "scenario": "e2_lidar_loss",
+   "code": "E2",
+   "run": "20261216_113107",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.828725999995186,
+     "search_time_ms": 4.013179999901695,
+     "expanded_cells": 288,
+     "path_length_m": 4.695256714465758
+    },
+    {
+     "request_id": 30100000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.870038999992175,
+     "search_time_ms": 2.3387909999428302,
+     "expanded_cells": 180,
+     "path_length_m": 2.70297143993094
+    }
+   ],
+   "targets": [
+    [
+     -4.582802753970018,
+     -0.7852096401037063
+    ],
+    [
+     -6.982802753970018,
+     0.41479035989629376
+    ],
+    [
+     -8.182802753970018,
+     1.1147903598962938
+    ],
+    [
+     -6.382802753970019,
+     -0.48520964010370626
+    ],
+    [
+     -4.582802753970018,
+     -1.3852096401037062
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": null,
+   "final_state": "failed",
+   "reason": "failsafe landing finished, disarmed",
+   "result": "failure",
+   "waypoints_reached": 1,
+   "error_mean_m": 0.07195108106622113,
+   "error_max_m": 0.07195108106622113,
+   "planned_length_m": 7.398228154396698,
+   "travelled_m": 6.56262947449709,
+   "planning_time_ms": 31.69876499998736,
+   "expanded_cells": 468,
+   "replans": 0,
+   "straight_moves": 101,
+   "diagonal_moves": 40,
+   "turns": 1,
+   "duration_s": 25.600000000000005,
+   "min_lidar_m": 0.9224963784217834,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 33.300000000000004,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.07195108106622113,
+   "error_p2_m": null,
+   "error_p3_m": null,
+   "error_p4_m": null,
+   "error_p5_m": null,
+   "expected": "failsafe landing after the scan is lost",
+   "trigger_time_s": 32.2,
+   "reaction_time_s": 1.1000000000000014,
+   "safe_state": "yes"
+  },
+  {
+   "scenario": "e2_lidar_loss",
+   "code": "E2",
+   "run": "20261216_113411",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 21.881007000047248,
+     "search_time_ms": 8.691196000086165,
+     "expanded_cells": 446,
+     "path_length_m": 4.759860085725411
+    },
+    {
+     "request_id": 31500000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 16.578729999991992,
+     "search_time_ms": 2.825838000035219,
+     "expanded_cells": 190,
+     "path_length_m": 2.714337188415159
+    }
+   ],
+   "targets": [
+    [
+     -4.582802753970018,
+     -0.7852096401037063
+    ],
+    [
+     -6.982802753970018,
+     0.41479035989629376
+    ],
+    [
+     -8.182802753970018,
+     1.1147903598962938
+    ],
+    [
+     -6.382802753970019,
+     -0.48520964010370626
+    ],
+    [
+     -4.582802753970018,
+     -1.3852096401037062
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": null,
+   "final_state": "failed",
+   "reason": "failsafe landing finished, disarmed",
+   "result": "failure",
+   "waypoints_reached": 1,
+   "error_mean_m": 0.06321801527401312,
+   "error_max_m": 0.06321801527401312,
+   "planned_length_m": 7.47419727414057,
+   "travelled_m": 6.64136568253133,
+   "planning_time_ms": 38.45973700003924,
+   "expanded_cells": 636,
+   "replans": 0,
+   "straight_moves": 101,
+   "diagonal_moves": 39,
+   "turns": 1,
+   "duration_s": 27.000000000000004,
+   "min_lidar_m": 0.953721821308136,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 34.7,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.06321801527401312,
+   "error_p2_m": null,
+   "error_p3_m": null,
+   "error_p4_m": null,
+   "error_p5_m": null,
+   "expected": "failsafe landing after the scan is lost",
+   "trigger_time_s": 33.6,
+   "reaction_time_s": 1.1000000000000014,
+   "safe_state": "yes"
+  },
+  {
+   "scenario": "e3_odometry_loss",
+   "code": "E3",
+   "run": "20261216_113748",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 14.24439999993865,
+     "search_time_ms": 3.8767150000467154,
+     "expanded_cells": 288,
+     "path_length_m": 4.694827391894531
+    },
+    {
+     "request_id": 29700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 16.882613999996465,
+     "search_time_ms": 2.4237910000692864,
+     "expanded_cells": 190,
+     "path_length_m": 2.708405824445351
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": null,
+   "final_state": "failed",
+   "reason": "failsafe landing finished, disarmed",
+   "result": "failure",
+   "waypoints_reached": 1,
+   "error_mean_m": 0.06098859603846826,
+   "error_max_m": 0.06098859603846826,
+   "planned_length_m": 7.403233216339882,
+   "travelled_m": 5.564047586186672,
+   "planning_time_ms": 31.127013999935116,
+   "expanded_cells": 478,
+   "replans": 0,
+   "straight_moves": 100,
+   "diagonal_moves": 40,
+   "turns": 1,
+   "duration_s": 25.7,
+   "min_lidar_m": 0.9221689105033875,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 32.9,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.06098859603846826,
+   "error_p2_m": null,
+   "error_p3_m": null,
+   "error_p4_m": null,
+   "error_p5_m": null,
+   "expected": "failsafe landing after odometry is lost",
+   "trigger_time_s": 31.8,
+   "reaction_time_s": 1.0999999999999979,
+   "safe_state": "yes"
+  },
+  {
+   "scenario": "e3_odometry_loss",
+   "code": "E3",
+   "run": "20261216_114044",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19800000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 16.643939999994473,
+     "search_time_ms": 4.564559000073132,
+     "expanded_cells": 288,
+     "path_length_m": 4.694246551745899
+    },
+    {
+     "request_id": 30200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 18.99681299983058,
+     "search_time_ms": 1.9516709999152226,
+     "expanded_cells": 138,
+     "path_length_m": 2.7000914421631332
+    }
+   ],
+   "targets": [
+    [
+     -4.582802753970018,
+     -0.7852096401037063
+    ],
+    [
+     -6.982802753970018,
+     0.41479035989629376
+    ],
+    [
+     -8.182802753970018,
+     1.1147903598962938
+    ],
+    [
+     -6.382802753970019,
+     -0.48520964010370626
+    ],
+    [
+     -4.582802753970018,
+     -1.3852096401037062
+    ]
+   ],
+   "obstacles": [],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": null,
+   "final_state": "failed",
+   "reason": "failsafe landing finished, disarmed",
+   "result": "failure",
+   "waypoints_reached": 1,
+   "error_mean_m": 0.08388498956310067,
+   "error_max_m": 0.08388498956310067,
+   "planned_length_m": 7.394337993909033,
+   "travelled_m": 5.576348335617315,
+   "planning_time_ms": 35.640752999825054,
+   "expanded_cells": 426,
+   "replans": 0,
+   "straight_moves": 101,
+   "diagonal_moves": 39,
+   "turns": 1,
+   "duration_s": 25.7,
+   "min_lidar_m": 0.9223772287368774,
+   "obstacle_on_map_delay_s": null,
+   "obstacle_to_stop_s": null,
+   "landing_started_s": 33.4,
+   "commands_after_landing_s": 0.0,
+   "error_p1_m": 0.08388498956310067,
+   "error_p2_m": null,
+   "error_p3_m": null,
+   "error_p4_m": null,
+   "error_p5_m": null,
+   "expected": "failsafe landing after odometry is lost",
+   "trigger_time_s": 32.300000000000004,
+   "reaction_time_s": 1.0999999999999943,
+   "safe_state": "yes"
+  },
+  {
+   "scenario": "e4_critical_distance",
+   "code": "E4",
+   "run": "20261216_121545",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 13.71585300012157,
+     "search_time_ms": 3.891765999924246,
+     "expanded_cells": 288,
+     "path_length_m": 4.696909711110137
+    },
+    {
+     "request_id": 29600000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 17.60201200022493,
+     "search_time_ms": 4.963263000263396,
+     "expanded_cells": 388,
+     "path_length_m": 4.583227663666804
+    },
+    {
+     "request_id": 44800000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 43.677952000052755,
+     "search_time_ms": 4.481827999825327,
+     "expanded_cells": 136,
+     "path_length_m": 1.4147413805687312
+    },
+    {
+     "request_id": 49700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 29.37142600012521,
+     "search_time_ms": 1.7702699997244054,
+     "expanded_cells": 115,
+     "path_length_m": 2.3651408575160655
+    },
+    {
+     "request_id": 56101000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 22.9205999999067,
+     "search_time_ms": 3.185222999945836,
+     "expanded_cells": 228,
+     "path_length_m": 2.4697784122929463
+    },
+    {
+     "request_id": 58601000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 34.182621000127256,
+     "search_time_ms": 2.545184000155132,
+     "expanded_cells": 61,
+     "path_length_m": 1.6293725448577956
+    },
+    {
+     "request_id": 61101000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 28.46937300000718,
+     "search_time_ms": 0.37888699989707675,
+     "expanded_cells": 30,
+     "path_length_m": 1.1830597080050027
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [
+    {
+     "name": "e4_box",
+     "requested_time": 28.700000000000003,
+     "footprint_map": [
+      [
+       -5.235313835471864,
+       -0.7438132232457555
+      ],
+      [
+       -4.935313835471865,
+       -0.4438132232457557
+      ]
+     ],
+     "first_on_map_time": 33.4,
+     "map_delay_s": 4.699999999999996,
+     "max_occupied_fraction": 0.5555555555555556
+    }
+   ],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": "(-0.55; 0.2)",
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.08298161806517776,
+   "error_max_m": 0.11817648775210018,
+   "planned_length_m": 15.529798025154685,
+   "travelled_m": 15.19824065957861,
+   "planning_time_ms": 189.9398370005656,
+   "expanded_cells": 1246,
+   "replans": 2,
+   "straight_moves": 151,
+   "diagonal_moves": 112,
+   "turns": 12,
+   "duration_s": 60.400000000000006,
+   "min_lidar_m": 0.3671616315841675,
+   "obstacle_on_map_delay_s": 4.699999999999996,
+   "obstacle_to_stop_s": 28.800000000000004,
+   "landing_started_s": 67.601,
+   "commands_after_landing_s": 0.008000000000009777,
+   "error_p1_m": 0.06256286677825024,
+   "error_p2_m": 0.06799269311348109,
+   "error_p3_m": 0.09064373721778227,
+   "error_p4_m": 0.07553230546427503,
+   "error_p5_m": 0.11817648775210018,
+   "expected": "stop and replan, no motion toward the obstacle",
+   "trigger_time_s": 28.700000000000003,
+   "reaction_time_s": 0.3000000000000007,
+   "safe_state": "yes"
+  },
+  {
+   "scenario": "e4_critical_distance",
+   "code": "E4",
+   "run": "20261216_122205",
+   "variant": "default",
+   "plans": [
+    {
+     "request_id": 19300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 16.3701750002474,
+     "search_time_ms": 4.329864999817801,
+     "expanded_cells": 288,
+     "path_length_m": 4.695856622602243
+    },
+    {
+     "request_id": 29700000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 24.301666999690497,
+     "search_time_ms": 9.76005599977725,
+     "expanded_cells": 406,
+     "path_length_m": 4.495321793703899
+    },
+    {
+     "request_id": 32200000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 34.25004699965939,
+     "search_time_ms": 10.993628000051103,
+     "expanded_cells": 341,
+     "path_length_m": 4.067237036976642
+    },
+    {
+     "request_id": 36101000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 57.92677999988882,
+     "search_time_ms": 10.221887000170682,
+     "expanded_cells": 235,
+     "path_length_m": 3.6806429202943196
+    },
+    {
+     "request_id": 48300000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 16.9389460002094,
+     "search_time_ms": 2.328910999949585,
+     "expanded_cells": 160,
+     "path_length_m": 1.4431226426404906
+    },
+    {
+     "request_id": 53601000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 27.61259999988397,
+     "search_time_ms": 1.8278590000591066,
+     "expanded_cells": 123,
+     "path_length_m": 2.389932257476098
+    },
+    {
+     "request_id": 60200000000,
+     "is_replan": false,
+     "success": true,
+     "planning_time_ms": 15.124614000342262,
+     "search_time_ms": 3.21992900035184,
+     "expanded_cells": 237,
+     "path_length_m": 2.460069225386704
+    },
+    {
+     "request_id": 62601000000,
+     "is_replan": true,
+     "success": true,
+     "planning_time_ms": 21.669136000127764,
+     "search_time_ms": 0.89778599976853,
+     "expanded_cells": 57,
+     "path_length_m": 1.6264001727632562
+    }
+   ],
+   "targets": [
+    [
+     -4.582780209804927,
+     -0.7851643731792655
+    ],
+    [
+     -6.982780209804927,
+     0.4148356268207346
+    ],
+    [
+     -8.182780209804926,
+     1.1148356268207347
+    ],
+    [
+     -6.3827802098049276,
+     -0.4851643731792654
+    ],
+    [
+     -4.582780209804927,
+     -1.3851643731792653
+    ]
+   ],
+   "obstacles": [
+    {
+     "name": "e4_box",
+     "requested_time": 28.8,
+     "footprint_map": [
+      [
+       -5.231377000727585,
+       -0.740585331354648
+      ],
+      [
+       -4.931260568114025,
+       -0.44046889874108786
+      ]
+     ],
+     "first_on_map_time": 31.978,
+     "map_delay_s": 3.178000000000001,
+     "max_occupied_fraction": 0.5833333333333334
+    }
+   ],
+   "ready_for_mission": false,
+   "tolerance_m": 0.2,
+   "obstacle_world": "(-0.55; 0.2)",
+   "final_state": "completed",
+   "reason": "landed and disarmed",
+   "result": "success",
+   "waypoints_reached": 5,
+   "error_mean_m": 0.08969263121401964,
+   "error_max_m": 0.19181036847131808,
+   "planned_length_m": 15.484302541809434,
+   "travelled_m": 15.224916547519067,
+   "planning_time_ms": 214.1939650000495,
+   "expanded_cells": 1847,
+   "replans": 3,
+   "straight_moves": 151,
+   "diagonal_moves": 114,
+   "turns": 13,
+   "duration_s": 62.400000000000006,
+   "min_lidar_m": 0.364585280418396,
+   "obstacle_on_map_delay_s": 3.178000000000001,
+   "obstacle_to_stop_s": 2.200000000000003,
+   "landing_started_s": 69.501,
+   "commands_after_landing_s": 0.001999999999995339,
+   "error_p1_m": 0.07137823349438037,
+   "error_p2_m": 0.05826013525005462,
+   "error_p3_m": 0.06804609583803743,
+   "error_p4_m": 0.058968323016307694,
+   "error_p5_m": 0.19181036847131808,
+   "expected": "stop and replan, no motion toward the obstacle",
+   "trigger_time_s": 28.8,
+   "reaction_time_s": 0.40000000000000213,
+   "safe_state": "yes"
+  }
+ ],
+ "scenarios": [
+  {
+   "code": "E1",
+   "scenario": "e1_no_path",
+   "variant": "default",
+   "runs": 2,
+   "successes": 0,
+   "safe_states": 2,
+   "error_mean_m": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "error_max_m": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "planned_length_m": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "travelled_m": {
+    "mean": 0.02006499398454579,
+    "min": 0.0,
+    "max": 0.04012998796909158
+   },
+   "planning_time_ms": {
+    "mean": 2195.9938735013793,
+    "min": 1994.134357002622,
+    "max": 2397.8533900001366
+   },
+   "expanded_cells": {
+    "mean": 111798,
+    "min": 111766,
+    "max": 111830
+   },
+   "replans": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "straight_moves": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "diagonal_moves": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "turns": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "duration_s": {
+    "mean": 34.150000000000006,
+    "min": 34.1,
+    "max": 34.2
+   },
+   "min_lidar_m": {
+    "mean": 1.4962505102157593,
+    "min": 1.4951409101486206,
+    "max": 1.497360110282898
+   },
+   "obstacle_on_map_delay_s": {
+    "mean": 0.5884999999999998,
+    "min": 0.5039999999999996,
+    "max": 0.673
+   },
+   "obstacle_to_stop_s": {
+    "mean": 27.85,
+    "min": 27.200000000000003,
+    "max": 28.500000000000004
+   },
+   "commands_after_landing_s": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  {
+   "code": "E2",
+   "scenario": "e2_lidar_loss",
+   "variant": "default",
+   "runs": 2,
+   "successes": 0,
+   "safe_states": 2,
+   "error_mean_m": {
+    "mean": 0.06758454817011712,
+    "min": 0.06321801527401312,
+    "max": 0.07195108106622113
+   },
+   "error_max_m": {
+    "mean": 0.06758454817011712,
+    "min": 0.06321801527401312,
+    "max": 0.07195108106622113
+   },
+   "planned_length_m": {
+    "mean": 7.436212714268634,
+    "min": 7.398228154396698,
+    "max": 7.47419727414057
+   },
+   "travelled_m": {
+    "mean": 6.60199757851421,
+    "min": 6.56262947449709,
+    "max": 6.64136568253133
+   },
+   "planning_time_ms": {
+    "mean": 35.0792510000133,
+    "min": 31.69876499998736,
+    "max": 38.45973700003924
+   },
+   "expanded_cells": {
+    "mean": 552,
+    "min": 468,
+    "max": 636
+   },
+   "replans": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "straight_moves": {
+    "mean": 101,
+    "min": 101,
+    "max": 101
+   },
+   "diagonal_moves": {
+    "mean": 39.5,
+    "min": 39,
+    "max": 40
+   },
+   "turns": {
+    "mean": 1,
+    "min": 1,
+    "max": 1
+   },
+   "duration_s": {
+    "mean": 26.300000000000004,
+    "min": 25.600000000000005,
+    "max": 27.000000000000004
+   },
+   "min_lidar_m": {
+    "mean": 0.9381090998649597,
+    "min": 0.9224963784217834,
+    "max": 0.953721821308136
+   },
+   "obstacle_on_map_delay_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "obstacle_to_stop_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "commands_after_landing_s": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  {
+   "code": "E3",
+   "scenario": "e3_odometry_loss",
+   "variant": "default",
+   "runs": 2,
+   "successes": 0,
+   "safe_states": 2,
+   "error_mean_m": {
+    "mean": 0.07243679280078447,
+    "min": 0.06098859603846826,
+    "max": 0.08388498956310067
+   },
+   "error_max_m": {
+    "mean": 0.07243679280078447,
+    "min": 0.06098859603846826,
+    "max": 0.08388498956310067
+   },
+   "planned_length_m": {
+    "mean": 7.398785605124457,
+    "min": 7.394337993909033,
+    "max": 7.403233216339882
+   },
+   "travelled_m": {
+    "mean": 5.570197960901993,
+    "min": 5.564047586186672,
+    "max": 5.576348335617315
+   },
+   "planning_time_ms": {
+    "mean": 33.383883499880085,
+    "min": 31.127013999935116,
+    "max": 35.640752999825054
+   },
+   "expanded_cells": {
+    "mean": 452,
+    "min": 426,
+    "max": 478
+   },
+   "replans": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "straight_moves": {
+    "mean": 100.5,
+    "min": 100,
+    "max": 101
+   },
+   "diagonal_moves": {
+    "mean": 39.5,
+    "min": 39,
+    "max": 40
+   },
+   "turns": {
+    "mean": 1,
+    "min": 1,
+    "max": 1
+   },
+   "duration_s": {
+    "mean": 25.7,
+    "min": 25.7,
+    "max": 25.7
+   },
+   "min_lidar_m": {
+    "mean": 0.9222730696201324,
+    "min": 0.9221689105033875,
+    "max": 0.9223772287368774
+   },
+   "obstacle_on_map_delay_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "obstacle_to_stop_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "commands_after_landing_s": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  {
+   "code": "E4",
+   "scenario": "e4_critical_distance",
+   "variant": "default",
+   "runs": 2,
+   "successes": 2,
+   "safe_states": 2,
+   "error_mean_m": {
+    "mean": 0.0863371246395987,
+    "min": 0.08298161806517776,
+    "max": 0.08969263121401964
+   },
+   "error_max_m": {
+    "mean": 0.15499342811170913,
+    "min": 0.11817648775210018,
+    "max": 0.19181036847131808
+   },
+   "planned_length_m": {
+    "mean": 15.507050283482059,
+    "min": 15.484302541809434,
+    "max": 15.529798025154685
+   },
+   "travelled_m": {
+    "mean": 15.211578603548839,
+    "min": 15.19824065957861,
+    "max": 15.224916547519067
+   },
+   "planning_time_ms": {
+    "mean": 202.06690100030755,
+    "min": 189.9398370005656,
+    "max": 214.1939650000495
+   },
+   "expanded_cells": {
+    "mean": 1546.5,
+    "min": 1246,
+    "max": 1847
+   },
+   "replans": {
+    "mean": 2.5,
+    "min": 2,
+    "max": 3
+   },
+   "straight_moves": {
+    "mean": 151,
+    "min": 151,
+    "max": 151
+   },
+   "diagonal_moves": {
+    "mean": 113,
+    "min": 112,
+    "max": 114
+   },
+   "turns": {
+    "mean": 12.5,
+    "min": 12,
+    "max": 13
+   },
+   "duration_s": {
+    "mean": 61.400000000000006,
+    "min": 60.400000000000006,
+    "max": 62.400000000000006
+   },
+   "min_lidar_m": {
+    "mean": 0.36587345600128174,
+    "min": 0.364585280418396,
+    "max": 0.3671616315841675
+   },
+   "obstacle_on_map_delay_s": {
+    "mean": 3.9389999999999983,
+    "min": 3.178000000000001,
+    "max": 4.699999999999996
+   },
+   "obstacle_to_stop_s": {
+    "mean": 15.500000000000004,
+    "min": 2.200000000000003,
+    "max": 28.800000000000004
+   },
+   "commands_after_landing_s": {
+    "mean": 0.005000000000002558,
+    "min": 0.001999999999995339,
+    "max": 0.008000000000009777
+   }
+  },
+  {
+   "code": "T1",
+   "scenario": "t1_readiness",
+   "variant": "default",
+   "runs": 1,
+   "successes": 1,
+   "safe_states": 0,
+   "error_mean_m": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "error_max_m": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "planned_length_m": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "travelled_m": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "planning_time_ms": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "expanded_cells": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "replans": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "straight_moves": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "diagonal_moves": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "turns": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "duration_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "min_lidar_m": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "obstacle_on_map_delay_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "obstacle_to_stop_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "commands_after_landing_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   }
+  },
+  {
+   "code": "T2",
+   "scenario": "t2_route",
+   "variant": "default",
+   "runs": 3,
+   "successes": 3,
+   "safe_states": 0,
+   "error_mean_m": {
+    "mean": 0.06732648249755147,
+    "min": 0.06298706406922197,
+    "max": 0.07082363674287431
+   },
+   "error_max_m": {
+    "mean": 0.09268314640776701,
+    "min": 0.0878909517012501,
+    "max": 0.09618889721549694
+   },
+   "planned_length_m": {
+    "mean": 13.237475023030571,
+    "min": 13.203635918265258,
+    "max": 13.276348694569624
+   },
+   "travelled_m": {
+    "mean": 13.131540710364304,
+    "min": 13.088431491639813,
+    "max": 13.163132250131584
+   },
+   "planning_time_ms": {
+    "mean": 136.5062216670291,
+    "min": 102.89128800286562,
+    "max": 203.35794399943552
+   },
+   "expanded_cells": {
+    "mean": 1014,
+    "min": 930,
+    "max": 1129
+   },
+   "replans": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "straight_moves": {
+    "mean": 133.33333333333334,
+    "min": 133,
+    "max": 134
+   },
+   "diagonal_moves": {
+    "mean": 103.33333333333333,
+    "min": 103,
+    "max": 104
+   },
+   "turns": {
+    "mean": 1,
+    "min": 1,
+    "max": 1
+   },
+   "duration_s": {
+    "mean": 47.46666666666667,
+    "min": 46.900000000000006,
+    "max": 48.3
+   },
+   "min_lidar_m": {
+    "mean": 0.9412648677825928,
+    "min": 0.9175293445587158,
+    "max": 0.983750581741333
+   },
+   "obstacle_on_map_delay_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "obstacle_to_stop_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "commands_after_landing_s": {
+    "mean": 0.0013333333333325943,
+    "min": 0.0,
+    "max": 0.003999999999997783
+   }
+  },
+  {
+   "code": "T3",
+   "scenario": "t3_static_obstacle",
+   "variant": "default",
+   "runs": 3,
+   "successes": 3,
+   "safe_states": 0,
+   "error_mean_m": {
+    "mean": 0.07106041902609521,
+    "min": 0.06760206812095287,
+    "max": 0.07361773668977385
+   },
+   "error_max_m": {
+    "mean": 0.10112068513390625,
+    "min": 0.09636185969493882,
+    "max": 0.10532098462496578
+   },
+   "planned_length_m": {
+    "mean": 13.83607336458256,
+    "min": 13.828164272586722,
+    "max": 13.841663655750605
+   },
+   "travelled_m": {
+    "mean": 13.73032988395353,
+    "min": 13.651922056535641,
+    "max": 13.805079623398916
+   },
+   "planning_time_ms": {
+    "mean": 198.15319500048645,
+    "min": 175.66899599842145,
+    "max": 209.66833200509427
+   },
+   "expanded_cells": {
+    "mean": 2446.3333333333335,
+    "min": 2275,
+    "max": 2550
+   },
+   "replans": {
+    "mean": 2.3333333333333335,
+    "min": 2,
+    "max": 3
+   },
+   "straight_moves": {
+    "mean": 108.66666666666667,
+    "min": 108,
+    "max": 109
+   },
+   "diagonal_moves": {
+    "mean": 129.33333333333334,
+    "min": 129,
+    "max": 130
+   },
+   "turns": {
+    "mean": 3,
+    "min": 3,
+    "max": 3
+   },
+   "duration_s": {
+    "mean": 52.63333333333333,
+    "min": 52.0,
+    "max": 53.50000000000001
+   },
+   "min_lidar_m": {
+    "mean": 0.803812563419342,
+    "min": 0.7737390995025635,
+    "max": 0.8346326351165771
+   },
+   "obstacle_on_map_delay_s": {
+    "mean": 1.1400000000000003,
+    "min": 1.0199999999999996,
+    "max": 1.3000000000000007
+   },
+   "obstacle_to_stop_s": {
+    "mean": 14.6,
+    "min": 14.3,
+    "max": 14.899999999999999
+   },
+   "commands_after_landing_s": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  {
+   "code": "T4",
+   "scenario": "t4_dynamic_obstacle",
+   "variant": "custom (6.6; 1.3)",
+   "runs": 1,
+   "successes": 1,
+   "safe_states": 0,
+   "error_mean_m": {
+    "mean": 0.06276526186040567,
+    "min": 0.06276526186040567,
+    "max": 0.06276526186040567
+   },
+   "error_max_m": {
+    "mean": 0.09877090671585753,
+    "min": 0.09877090671585753,
+    "max": 0.09877090671585753
+   },
+   "planned_length_m": {
+    "mean": 13.208267492745895,
+    "min": 13.208267492745895,
+    "max": 13.208267492745895
+   },
+   "travelled_m": {
+    "mean": 14.406722239233636,
+    "min": 14.406722239233636,
+    "max": 14.406722239233636
+   },
+   "planning_time_ms": {
+    "mean": 118.25499499900616,
+    "min": 118.25499499900616,
+    "max": 118.25499499900616
+   },
+   "expanded_cells": {
+    "mean": 2107,
+    "min": 2107,
+    "max": 2107
+   },
+   "replans": {
+    "mean": 2,
+    "min": 2,
+    "max": 2
+   },
+   "straight_moves": {
+    "mean": 131,
+    "min": 131,
+    "max": 131
+   },
+   "diagonal_moves": {
+    "mean": 104,
+    "min": 104,
+    "max": 104
+   },
+   "turns": {
+    "mean": 1,
+    "min": 1,
+    "max": 1
+   },
+   "duration_s": {
+    "mean": 54.40000000000001,
+    "min": 54.40000000000001,
+    "max": 54.40000000000001
+   },
+   "min_lidar_m": {
+    "mean": 0.6716750264167786,
+    "min": 0.6716750264167786,
+    "max": 0.6716750264167786
+   },
+   "obstacle_on_map_delay_s": {
+    "mean": 3.8249999999999993,
+    "min": 3.8249999999999993,
+    "max": 3.8249999999999993
+   },
+   "obstacle_to_stop_s": {
+    "mean": 0.3999999999999986,
+    "min": 0.3999999999999986,
+    "max": 0.3999999999999986
+   },
+   "commands_after_landing_s": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  {
+   "code": "T4",
+   "scenario": "t4_dynamic_obstacle",
+   "variant": "custom (7.4; 1.05)",
+   "runs": 1,
+   "successes": 1,
+   "safe_states": 0,
+   "error_mean_m": {
+    "mean": 0.06165307044451316,
+    "min": 0.06165307044451316,
+    "max": 0.06165307044451316
+   },
+   "error_max_m": {
+    "mean": 0.09783461605898161,
+    "min": 0.09783461605898161,
+    "max": 0.09783461605898161
+   },
+   "planned_length_m": {
+    "mean": 13.150451358026912,
+    "min": 13.150451358026912,
+    "max": 13.150451358026912
+   },
+   "travelled_m": {
+    "mean": 14.231243356101045,
+    "min": 14.231243356101045,
+    "max": 14.231243356101045
+   },
+   "planning_time_ms": {
+    "mean": 125.96933500026353,
+    "min": 125.96933500026353,
+    "max": 125.96933500026353
+   },
+   "expanded_cells": {
+    "mean": 1359,
+    "min": 1359,
+    "max": 1359
+   },
+   "replans": {
+    "mean": 2,
+    "min": 2,
+    "max": 2
+   },
+   "straight_moves": {
+    "mean": 133,
+    "min": 133,
+    "max": 133
+   },
+   "diagonal_moves": {
+    "mean": 102,
+    "min": 102,
+    "max": 102
+   },
+   "turns": {
+    "mean": 1,
+    "min": 1,
+    "max": 1
+   },
+   "duration_s": {
+    "mean": 55.8,
+    "min": 55.8,
+    "max": 55.8
+   },
+   "min_lidar_m": {
+    "mean": 0.3027555048465729,
+    "min": 0.3027555048465729,
+    "max": 0.3027555048465729
+   },
+   "obstacle_on_map_delay_s": {
+    "mean": 7.573999999999998,
+    "min": 7.573999999999998,
+    "max": 7.573999999999998
+   },
+   "obstacle_to_stop_s": {
+    "mean": 0.3999999999999986,
+    "min": 0.3999999999999986,
+    "max": 0.3999999999999986
+   },
+   "commands_after_landing_s": {
+    "mean": 0.0030000000000001137,
+    "min": 0.0030000000000001137,
+    "max": 0.0030000000000001137
+   }
+  },
+  {
+   "code": "T4",
+   "scenario": "t4_dynamic_obstacle",
+   "variant": "default",
+   "runs": 3,
+   "successes": 3,
+   "safe_states": 0,
+   "error_mean_m": {
+    "mean": 0.0640766530316287,
+    "min": 0.06289550672508189,
+    "max": 0.06497955736687742
+   },
+   "error_max_m": {
+    "mean": 0.08976040093669711,
+    "min": 0.08815537470182448,
+    "max": 0.09168151673054067
+   },
+   "planned_length_m": {
+    "mean": 13.207179414939505,
+    "min": 13.189139121277181,
+    "max": 13.229971886869686
+   },
+   "travelled_m": {
+    "mean": 14.235550668301697,
+    "min": 14.17382840209229,
+    "max": 14.300069005479925
+   },
+   "planning_time_ms": {
+    "mean": 156.47665799770039,
+    "min": 130.18552800349426,
+    "max": 171.59397199793602
+   },
+   "expanded_cells": {
+    "mean": 2413.6666666666665,
+    "min": 2247,
+    "max": 2700
+   },
+   "replans": {
+    "mean": 2.3333333333333335,
+    "min": 2,
+    "max": 3
+   },
+   "straight_moves": {
+    "mean": 131.33333333333334,
+    "min": 131,
+    "max": 132
+   },
+   "diagonal_moves": {
+    "mean": 104.66666666666667,
+    "min": 103,
+    "max": 106
+   },
+   "turns": {
+    "mean": 1,
+    "min": 1,
+    "max": 1
+   },
+   "duration_s": {
+    "mean": 55.73333333333334,
+    "min": 55.30000000000001,
+    "max": 56.60000000000001
+   },
+   "min_lidar_m": {
+    "mean": 0.7798327207565308,
+    "min": 0.7727043032646179,
+    "max": 0.792397141456604
+   },
+   "obstacle_on_map_delay_s": {
+    "mean": 5.062666666666669,
+    "min": 4.205000000000002,
+    "max": 6.6030000000000015
+   },
+   "obstacle_to_stop_s": {
+    "mean": 0.5999999999999991,
+    "min": 0.3999999999999986,
+    "max": 0.6999999999999993
+   },
+   "commands_after_landing_s": {
+    "mean": 0.002000000000000076,
+    "min": 0.0,
+    "max": 0.006000000000000227
+   }
+  },
+  {
+   "code": "T5",
+   "scenario": "t5_tolerance_010",
+   "variant": "default",
+   "runs": 3,
+   "successes": 3,
+   "safe_states": 0,
+   "error_mean_m": {
+    "mean": 0.017927340500343884,
+    "min": 0.016648189440658687,
+    "max": 0.020205077344791968
+   },
+   "error_max_m": {
+    "mean": 0.025338031222696965,
+    "min": 0.0243005696750751,
+    "max": 0.025927256152464544
+   },
+   "planned_length_m": {
+    "mean": 13.157337899711017,
+    "min": 13.124223632782375,
+    "max": 13.175126822143469
+   },
+   "travelled_m": {
+    "mean": 13.301157877433969,
+    "min": 13.274519126116457,
+    "max": 13.331698617755256
+   },
+   "planning_time_ms": {
+    "mean": 93.04529566967783,
+    "min": 89.78564499921049,
+    "max": 96.40003000458819
+   },
+   "expanded_cells": {
+    "mean": 1011,
+    "min": 971,
+    "max": 1031
+   },
+   "replans": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "straight_moves": {
+    "mean": 131.66666666666666,
+    "min": 131,
+    "max": 132
+   },
+   "diagonal_moves": {
+    "mean": 104,
+    "min": 104,
+    "max": 104
+   },
+   "turns": {
+    "mean": 0.6666666666666666,
+    "min": 0,
+    "max": 1
+   },
+   "duration_s": {
+    "mean": 50.333333333333336,
+    "min": 50.10000000000001,
+    "max": 50.5
+   },
+   "min_lidar_m": {
+    "mean": 0.8732650677363077,
+    "min": 0.7760161757469177,
+    "max": 0.9226094484329224
+   },
+   "obstacle_on_map_delay_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "obstacle_to_stop_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "commands_after_landing_s": {
+    "mean": 0.001000000000000038,
+    "min": 0.0,
+    "max": 0.0030000000000001137
+   }
+  },
+  {
+   "code": "T5",
+   "scenario": "t5_tolerance_020",
+   "variant": "default",
+   "runs": 3,
+   "successes": 3,
+   "safe_states": 0,
+   "error_mean_m": {
+    "mean": 0.0690709207012692,
+    "min": 0.06639937656346391,
+    "max": 0.07305637929605302
+   },
+   "error_max_m": {
+    "mean": 0.09157403309626165,
+    "min": 0.08247799489493879,
+    "max": 0.098294868712065
+   },
+   "planned_length_m": {
+    "mean": 13.240388806359464,
+    "min": 13.220048774216252,
+    "max": 13.256870216685659
+   },
+   "travelled_m": {
+    "mean": 13.110821561784666,
+    "min": 13.084434783223191,
+    "max": 13.138416585444336
+   },
+   "planning_time_ms": {
+    "mean": 135.36162433471569,
+    "min": 116.85745399881853,
+    "max": 151.5401400065457
+   },
+   "expanded_cells": {
+    "mean": 934.6666666666666,
+    "min": 915,
+    "max": 970
+   },
+   "replans": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "straight_moves": {
+    "mean": 132.66666666666666,
+    "min": 132,
+    "max": 133
+   },
+   "diagonal_moves": {
+    "mean": 103.66666666666667,
+    "min": 103,
+    "max": 104
+   },
+   "turns": {
+    "mean": 1,
+    "min": 1,
+    "max": 1
+   },
+   "duration_s": {
+    "mean": 46.79933333333334,
+    "min": 46.69800000000001,
+    "max": 46.9
+   },
+   "min_lidar_m": {
+    "mean": 0.9358499050140381,
+    "min": 0.9082536697387695,
+    "max": 0.9843961596488953
+   },
+   "obstacle_on_map_delay_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "obstacle_to_stop_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "commands_after_landing_s": {
+    "mean": -0.001000000000000038,
+    "min": -0.0030000000000001137,
+    "max": 0.0
+   }
+  },
+  {
+   "code": "T5",
+   "scenario": "t5_tolerance_040",
+   "variant": "default",
+   "runs": 3,
+   "successes": 3,
+   "safe_states": 0,
+   "error_mean_m": {
+    "mean": 0.12003530884122894,
+    "min": 0.11699158574914637,
+    "max": 0.12365688493306397
+   },
+   "error_max_m": {
+    "mean": 0.1482163385625319,
+    "min": 0.13880866118111623,
+    "max": 0.15514745201933128
+   },
+   "planned_length_m": {
+    "mean": 13.288747555342141,
+    "min": 13.264777310897461,
+    "max": 13.309526180970261
+   },
+   "travelled_m": {
+    "mean": 12.870577790959151,
+    "min": 12.840727329659556,
+    "max": 12.918583120916596
+   },
+   "planning_time_ms": {
+    "mean": 90.13975433117594,
+    "min": 88.3865430005244,
+    "max": 92.74515099241398
+   },
+   "expanded_cells": {
+    "mean": 1045,
+    "min": 1028,
+    "max": 1071
+   },
+   "replans": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "straight_moves": {
+    "mean": 133.66666666666666,
+    "min": 133,
+    "max": 135
+   },
+   "diagonal_moves": {
+    "mean": 104,
+    "min": 102,
+    "max": 105
+   },
+   "turns": {
+    "mean": 1,
+    "min": 1,
+    "max": 1
+   },
+   "duration_s": {
+    "mean": 44.0,
+    "min": 43.8,
+    "max": 44.10000000000001
+   },
+   "min_lidar_m": {
+    "mean": 0.9187660217285156,
+    "min": 0.9140521883964539,
+    "max": 0.922404944896698
+   },
+   "obstacle_on_map_delay_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "obstacle_to_stop_s": {
+    "mean": null,
+    "min": null,
+    "max": null
+   },
+   "commands_after_landing_s": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  }
+ ],
+ "t5_tolerance": [
+  {
+   "tolerance_m": 0.1,
+   "runs": 3,
+   "successes": 3,
+   "error_mean_m_mean": 0.017927340500343884,
+   "error_mean_m_std": 0.0019775598771694107,
+   "error_mean_m_min": 0.016648189440658687,
+   "error_mean_m_max": 0.020205077344791968,
+   "error_max_m_mean": 0.025338031222696965,
+   "error_max_m_std": 0.0009012293121728262,
+   "error_max_m_min": 0.0243005696750751,
+   "error_max_m_max": 0.025927256152464544,
+   "duration_s_mean": 50.333333333333336,
+   "duration_s_std": 0.20816659994660827,
+   "duration_s_min": 50.10000000000001,
+   "duration_s_max": 50.5,
+   "travelled_m_mean": 13.301157877433969,
+   "travelled_m_std": 0.02878876004028385,
+   "travelled_m_min": 13.274519126116457,
+   "travelled_m_max": 13.331698617755256,
+   "planned_length_m_mean": 13.157337899711017,
+   "planned_length_m_std": 0.028704238532454726,
+   "planned_length_m_min": 13.124223632782375,
+   "planned_length_m_max": 13.175126822143469,
+   "planning_time_ms_mean": 93.04529566967783,
+   "planning_time_ms_std": 3.3082174848812875,
+   "planning_time_ms_min": 89.78564499921049,
+   "planning_time_ms_max": 96.40003000458819,
+   "expanded_cells_mean": 1011,
+   "expanded_cells_std": 34.64101615137755,
+   "expanded_cells_min": 971,
+   "expanded_cells_max": 1031,
+   "replans_mean": 0,
+   "replans_std": 0.0,
+   "replans_min": 0,
+   "replans_max": 0,
+   "min_lidar_m_mean": 0.8732650677363077,
+   "min_lidar_m_std": 0.08422308799164317,
+   "min_lidar_m_min": 0.7760161757469177,
+   "min_lidar_m_max": 0.9226094484329224
+  },
+  {
+   "tolerance_m": 0.2,
+   "runs": 3,
+   "successes": 3,
+   "error_mean_m_mean": 0.0690709207012692,
+   "error_mean_m_std": 0.00351762700490225,
+   "error_mean_m_min": 0.06639937656346391,
+   "error_mean_m_max": 0.07305637929605302,
+   "error_max_m_mean": 0.09157403309626165,
+   "error_max_m_std": 0.008171570523982345,
+   "error_max_m_min": 0.08247799489493879,
+   "error_max_m_max": 0.098294868712065,
+   "duration_s_mean": 46.79933333333334,
+   "duration_s_std": 0.10100165015153181,
+   "duration_s_min": 46.69800000000001,
+   "duration_s_max": 46.9,
+   "travelled_m_mean": 13.110821561784666,
+   "travelled_m_std": 0.027011176111448463,
+   "travelled_m_min": 13.084434783223191,
+   "travelled_m_max": 13.138416585444336,
+   "planned_length_m_mean": 13.240388806359464,
+   "planned_length_m_std": 0.018711530619568,
+   "planned_length_m_min": 13.220048774216252,
+   "planned_length_m_max": 13.256870216685659,
+   "planning_time_ms_mean": 135.36162433471569,
+   "planning_time_ms_std": 17.45791165603783,
+   "planning_time_ms_min": 116.85745399881853,
+   "planning_time_ms_max": 151.5401400065457,
+   "expanded_cells_mean": 934.6666666666666,
+   "expanded_cells_std": 30.6648550189518,
+   "expanded_cells_min": 915,
+   "expanded_cells_max": 970,
+   "replans_mean": 0,
+   "replans_std": 0.0,
+   "replans_min": 0,
+   "replans_max": 0,
+   "min_lidar_m_mean": 0.9358499050140381,
+   "min_lidar_m_std": 0.04217341788145411,
+   "min_lidar_m_min": 0.9082536697387695,
+   "min_lidar_m_max": 0.9843961596488953
+  },
+  {
+   "tolerance_m": 0.4,
+   "runs": 3,
+   "successes": 3,
+   "error_mean_m_mean": 0.12003530884122894,
+   "error_mean_m_std": 0.003370013185400816,
+   "error_mean_m_min": 0.11699158574914637,
+   "error_mean_m_max": 0.12365688493306397,
+   "error_max_m_mean": 0.1482163385625319,
+   "error_max_m_std": 0.008446244619253473,
+   "error_max_m_min": 0.13880866118111623,
+   "error_max_m_max": 0.15514745201933128,
+   "duration_s_mean": 44.0,
+   "duration_s_std": 0.17320508075689225,
+   "duration_s_min": 43.8,
+   "duration_s_max": 44.10000000000001,
+   "travelled_m_mean": 12.870577790959151,
+   "travelled_m_std": 0.041983097790095805,
+   "travelled_m_min": 12.840727329659556,
+   "travelled_m_max": 12.918583120916596,
+   "planned_length_m_mean": 13.288747555342141,
+   "planned_length_m_std": 0.022544515213256167,
+   "planned_length_m_min": 13.264777310897461,
+   "planned_length_m_max": 13.309526180970261,
+   "planning_time_ms_mean": 90.13975433117594,
+   "planning_time_ms_std": 2.3008760907513177,
+   "planning_time_ms_min": 88.3865430005244,
+   "planning_time_ms_max": 92.74515099241398,
+   "expanded_cells_mean": 1045,
+   "expanded_cells_std": 22.869193252058544,
+   "expanded_cells_min": 1028,
+   "expanded_cells_max": 1071,
+   "replans_mean": 0,
+   "replans_std": 0.0,
+   "replans_min": 0,
+   "replans_max": 0,
+   "min_lidar_m_mean": 0.9187660217285156,
+   "min_lidar_m_std": 0.004278867745490751,
+   "min_lidar_m_min": 0.9140521883964539,
+   "min_lidar_m_max": 0.922404944896698
+  }
+ ]
+}

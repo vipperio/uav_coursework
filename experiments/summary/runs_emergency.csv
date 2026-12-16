@@ -1,0 +1,9 @@
+code,scenario,run,expected,final_state,reason,safe_state,trigger_time_s,reaction_time_s,waypoints_reached,replans,min_lidar_m,duration_s,landing_started_s,commands_after_landing_s
+E1,e1_no_path,20261216_040804,failsafe landing after the replanning timeout,failed,"failsafe landing finished, disarmed",yes,19.201,15.099,0,0,1.497,34.200,34.300,0.000
+E1,e1_no_path,20261216_112724,failsafe landing after the replanning timeout,failed,"failsafe landing finished, disarmed",yes,19.309,14.991,0,0,1.495,34.100,34.300,0.000
+E2,e2_lidar_loss,20261216_113107,failsafe landing after the scan is lost,failed,"failsafe landing finished, disarmed",yes,32.200,1.100,1,0,0.922,25.600,33.300,0.000
+E2,e2_lidar_loss,20261216_113411,failsafe landing after the scan is lost,failed,"failsafe landing finished, disarmed",yes,33.600,1.100,1,0,0.954,27.000,34.700,0.000
+E3,e3_odometry_loss,20261216_113748,failsafe landing after odometry is lost,failed,"failsafe landing finished, disarmed",yes,31.800,1.100,1,0,0.922,25.700,32.900,0.000
+E3,e3_odometry_loss,20261216_114044,failsafe landing after odometry is lost,failed,"failsafe landing finished, disarmed",yes,32.300,1.100,1,0,0.922,25.700,33.400,0.000
+E4,e4_critical_distance,20261216_121545,"stop and replan, no motion toward the obstacle",completed,landed and disarmed,yes,28.700,0.300,5,2,0.367,60.400,67.601,0.008
+E4,e4_critical_distance,20261216_122205,"stop and replan, no motion toward the obstacle",completed,landed and disarmed,yes,28.800,0.400,5,3,0.365,62.400,69.501,0.002

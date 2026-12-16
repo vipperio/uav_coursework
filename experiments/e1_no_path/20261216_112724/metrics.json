@@ -1,0 +1,362 @@
+{
+  "scenario": "e1_no_path",
+  "final_state": "failed",
+  "final_reason": "failsafe landing finished, disarmed",
+  "ready_for_mission": false,
+  "targets": [
+    [
+      -4.6206277426752305,
+      -0.8219200165488056
+    ],
+    [
+      -7.020627742675231,
+      0.3780799834511944
+    ],
+    [
+      -8.22062774267523,
+      1.0780799834511945
+    ],
+    [
+      -6.420627742675231,
+      -0.5219200165488056
+    ],
+    [
+      -4.6206277426752305,
+      -1.4219200165488055
+    ]
+  ],
+  "metrics": {
+    "planned_path_length_m": 0.0,
+    "travelled_distance_m": 0.04012998796909158,
+    "planning_time_total_ms": 2397.8533900001366,
+    "planning_time_max_ms": 309.15353300002835,
+    "expanded_cells_total": 111830,
+    "plan_count": 14,
+    "replan_count": 0,
+    "straight_moves": 0,
+    "diagonal_moves": 0,
+    "turn_count": 0,
+    "mission_duration_s": 34.1,
+    "min_obstacle_distance_m": 1.4951409101486206,
+    "max_waypoint_error_m": null,
+    "mean_waypoint_error_m": null,
+    "waypoints_reached": 0,
+    "success": false,
+    "waypoint_errors": [],
+    "plans": [
+      {
+        "request_id": 19300000000,
+        "is_replan": false,
+        "success": false,
+        "planning_time_ms": 139.92252700001018,
+        "search_time_ms": 125.25933400002032,
+        "expanded_cells": 7961,
+        "path_length_m": 0.0
+      },
+      {
+        "request_id": 20400000000,
+        "is_replan": false,
+        "success": false,
+        "planning_time_ms": 165.90410500003827,
+        "search_time_ms": 151.71318299996983,
+        "expanded_cells": 7961,
+        "path_length_m": 0.0
+      },
+      {
+        "request_id": 21500000000,
+        "is_replan": false,
+        "success": false,
+        "planning_time_ms": 202.8561439999521,
+        "search_time_ms": 176.993594999999,
+        "expanded_cells": 7964,
+        "path_length_m": 0.0
+      },
+      {
+        "request_id": 22600000000,
+        "is_replan": false,
+        "success": false,
+        "planning_time_ms": 244.14720300001136,
+        "search_time_ms": 230.35313600001928,
+        "expanded_cells": 8023,
+        "path_length_m": 0.0
+      },
+      {
+        "request_id": 23700000000,
+        "is_replan": false,
+        "success": false,
+        "planning_time_ms": 125.15587299998288,
+        "search_time_ms": 114.90396599998576,
+        "expanded_cells": 7973,
+        "path_length_m": 0.0
+      },
+      {
+        "request_id": 24800000000,
+        "is_replan": false,
+        "success": false,
+        "planning_time_ms": 169.24436099998275,
+        "search_time_ms": 156.93716699996685,
+        "expanded_cells": 7999,
+        "path_length_m": 0.0
+      },
+      {
+        "request_id": 25900000000,
+        "is_replan": false,
+        "success": false,
+        "planning_time_ms": 168.53793300003872,
+        "search_time_ms": 154.99210899997706,
+        "expanded_cells": 8023,
+        "path_length_m": 0.0
+      },
+      {
+        "request_id": 27000000000,
+        "is_replan": false,
+        "success": false,
+        "planning_time_ms": 141.13667899999882,
+        "search_time_ms": 124.13343299999724,
+        "expanded_cells": 8014,
+        "path_length_m": 0.0
+      },
+      {
+        "request_id": 28100000000,
+        "is_replan": false,
+        "success": false,
+        "planning_time_ms": 309.15353300002835,
+        "search_time_ms": 295.7712539999875,
+        "expanded_cells": 7967,
+        "path_length_m": 0.0
+      },
+      {
+        "request_id": 29300000000,
+        "is_replan": false,
+        "success": false,
+        "planning_time_ms": 155.9849490000147,
+        "search_time_ms": 143.69739799997205,
+        "expanded_cells": 7979,
+        "path_length_m": 0.0
+      },
+      {
+        "request_id": 30400000000,
+        "is_replan": false,
+        "success": false,
+        "planning_time_ms": 149.57748900002343,
+        "search_time_ms": 134.38946200000146,
+        "expanded_cells": 7983,
+        "path_length_m": 0.0
+      },
+      {
+        "request_id": 31500000000,
+        "is_replan": false,
+        "success": false,
+        "planning_time_ms": 147.47800399999278,
+        "search_time_ms": 129.64740099999972,
+        "expanded_cells": 7988,
+        "path_length_m": 0.0
+      },
+      {
+        "request_id": 32700000000,
+        "is_replan": false,
+        "success": false,
+        "planning_time_ms": 142.59235100001888,
+        "search_time_ms": 131.17885100001558,
+        "expanded_cells": 8012,
+        "path_length_m": 0.0
+      },
+      {
+        "request_id": 33800000000,
+        "is_replan": false,
+        "success": false,
+        "planning_time_ms": 136.16223900004343,
+        "search_time_ms": 125.58634699996674,
+        "expanded_cells": 7983,
+        "path_length_m": 0.0
+      }
+    ],
+    "skipped_waypoints": []
+  },
+  "obstacles": [
+    {
+      "name": "e1_bar",
+      "requested_time": 7.1000000000000005,
+      "footprint_map": [
+        [
+          -3.5986844924221106,
+          -2.8983890172428954
+        ],
+        [
+          -3.1974423335825204,
+          0.3017660152802384
+        ]
+      ],
+      "first_on_map_time": 7.604,
+      "map_delay_s": 0.5039999999999996,
+      "max_occupied_fraction": 0.23828125
+    }
+  ],
+  "event_counts": {
+    "obstacle_requested": 1,
+    "system_ready": 1,
+    "state_changed": 34,
+    "obstacle_created": 1,
+    "service_call": 11,
+    "service_result": 11,
+    "obstacle_on_map": 1,
+    "mission_started": 1,
+    "takeoff_completed": 1,
+    "plan_requested": 14,
+    "failed": 14,
+    "failsafe": 1,
+    "mission_finished": 1
+  },
+  "parameters": {
+    "scenario.name": "e1_no_path",
+    "scenario.fly_mission": true,
+    "route.offsets_x": [
+      4.6,
+      7.0,
+      8.2,
+      6.4,
+      4.6
+    ],
+    "route.offsets_y": [
+      0.8,
+      -0.4,
+      -1.1,
+      0.5,
+      1.4
+    ],
+    "planner.algorithm": "astar",
+    "planner.neighborhood": 8,
+    "planner.heuristic": "diagonal",
+    "planner.heuristic_weight": 1.0,
+    "planner.start_search_radius": 1.0,
+    "planner.goal_search_radius": 0.1,
+    "map.occupied_threshold": 65,
+    "map.allow_unknown_cells": true,
+    "map.unknown_cell_cost_factor": 3.0,
+    "map.safety_margin": 0.7,
+    "map.tracking_error_allowance": 0.1,
+    "map.scan_overlay_enabled": true,
+    "map.scan_overlay_max_range": 4.0,
+    "smoothing.mode": "until_converged",
+    "smoothing.max_iterations": 50,
+    "path_following.max_speed": 0.6,
+    "path_following.min_speed": 0.05,
+    "path_following.approach_gain": 0.8,
+    "path_following.lookahead_distance": 0.5,
+    "path_following.corner_angle_threshold": 0.35,
+    "path_following.corner_switch_distance": 0.1,
+    "waypoint.acceptance_tolerance": 0.2,
+    "waypoint.settle_time": 1.0,
+    "waypoint.hold_time": 1.0,
+    "obstacle_detection.critical_distance": 0.5,
+    "obstacle_detection.stop_distance_ahead": 1.15,
+    "obstacle_detection.heading_sector_half_angle": 0.35,
+    "obstacle_detection.goal_clearance": 0.5,
+    "obstacle_detection.near_stop_distance": 0.7,
+    "obstacle_detection.near_sector_half_angle": 1.2,
+    "obstacle_detection.path_corridor_half_width": 0.7,
+    "flight.takeoff_altitude": 2.0,
+    "flight.takeoff_reached_ratio": 0.9,
+    "flight.altitude_hold_gain": 0.5,
+    "flight.max_vertical_speed": 0.3,
+    "flight.min_flight_height": 1.0,
+    "flight.guided_mode": 4,
+    "flight.land_mode": 9,
+    "timeouts.system_ready": 120.0,
+    "timeouts.takeoff": 40.0,
+    "timeouts.leg": 120.0,
+    "timeouts.mission": 900.0,
+    "timeouts.replan": 15.0,
+    "timeouts.landing": 60.0,
+    "service_calls.call_timeout": 5.0,
+    "service_calls.retry_delay": 1.0,
+    "service_calls.max_attempts": 3,
+    "service_calls.prearm_max_attempts": 60,
+    "replanning.retry_delay": 1.0,
+    "replanning.path_check_period": 0.5,
+    "replanning.skip_blocked_waypoint_after": 2.0,
+    "data_freshness.odometry": 1.0,
+    "data_freshness.scan": 1.0,
+    "data_freshness.map": 5.0,
+    "data_freshness.tf": 1.0,
+    "data_freshness.vehicle_status": 2.0,
+    "readiness.required_nodes": [
+      "planner",
+      "path_follower",
+      "safety_monitor",
+      "mission_logger",
+      "cartographer_node",
+      "cartographer_occupancy_grid_node"
+    ],
+    "readiness.node_output_topics": [
+      "planner=/planner/reports",
+      "path_follower=/path_follower/events",
+      "safety_monitor=/safety/status",
+      "mission_logger=/mission_logger/run_directory",
+      "cartographer_node=/submap_list",
+      "cartographer_occupancy_grid_node=/map"
+    ],
+    "rates.control": 10.0,
+    "rates.safety": 10.0,
+    "rates.telemetry": 5.0,
+    "metrics.min_turn_angle": 0.05,
+    "metrics.min_travel_step": 0.02,
+    "logging.output_root": "experiments",
+    "logging.finish_delay": 2.0,
+    "frames.map": "map",
+    "frames.base_link": "base_link",
+    "frames.command_reference": "odom",
+    "frames.command_frame_id": "map",
+    "frames.height_reference": "odom",
+    "topics.vehicle_status": "/ap/v1/status",
+    "topics.velocity_command": "/ap/v1/cmd_vel",
+    "topics.odometry": "/odometry",
+    "topics.scan": "/scan",
+    "topics.map": "/map",
+    "topics.mission_state": "/mission/state",
+    "topics.mission_goal": "/mission/goal",
+    "topics.mission_events": "/mission/events",
+    "topics.planned_path": "/planner/path",
+    "topics.plan_reports": "/planner/reports",
+    "topics.safety_events": "/safety/events",
+    "topics.safety_status": "/safety/status",
+    "topics.follower_events": "/path_follower/events",
+    "topics.scenario_events": "/scenario/events",
+    "topics.run_directory": "/mission_logger/run_directory",
+    "services.prearm_check": "/ap/v1/prearm_check",
+    "services.mode_switch": "/ap/v1/mode_switch",
+    "services.arm_motors": "/ap/v1/arm_motors",
+    "services.takeoff": "/ap/v1/experimental/takeoff",
+    "obstacles.names": [
+      "e1_bar"
+    ],
+    "obstacles.x": [
+      5.0
+    ],
+    "obstacles.y": [
+      0.5
+    ],
+    "obstacles.size_x": [
+      0.4
+    ],
+    "obstacles.size_y": [
+      3.2
+    ],
+    "obstacles.height": [
+      4.0
+    ],
+    "obstacles.trigger": [
+      "start"
+    ],
+    "obstacles.trigger_leg": [
+      1
+    ],
+    "obstacles.trigger_delay": [
+      0.0
+    ],
+    "obstacles.relative_to_drone": [
+      false
+    ],
+    "scenario_overrides.source": "none"
+  }
+}

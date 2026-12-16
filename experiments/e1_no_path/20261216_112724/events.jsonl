@@ -1,0 +1,92 @@
+{"source": "scenario", "kind": "obstacle_requested", "time": 7.1000000000000005, "name": "e1_bar", "centre_world": [5.0, 0.5], "size": [0.4, 3.2, 4.0], "trigger": "start", "trigger_leg": 1, "drone_world": [8.400000000304608, 1.8], "footprint_map": [[-3.5986844924221106, -2.8983890172428954], [-3.1974423335825204, 0.3017660152802384]], "warnings": []}
+{"source": "mission", "kind": "system_ready", "time": 7.300000000000001}
+{"source": "mission", "kind": "state_changed", "time": 7.300000000000001, "previous": "waiting_for_system", "state": "prearm_check", "reason": "topics, services, nodes and TF available"}
+{"source": "scenario", "kind": "obstacle_created", "time": 7.300000000000001, "name": "e1_bar", "success": true, "detail": "data: true"}
+{"source": "mission", "kind": "service_call", "time": 7.4, "service": "prearm_check", "argument": null, "attempt": 1}
+{"source": "mission", "kind": "service_result", "time": 7.4, "service": "prearm_check", "success": false, "detail": "Vehicle is Not Armable"}
+{"source": "logger", "kind": "obstacle_on_map", "time": 7.604, "name": "e1_bar", "delay_s": 0.5039999999999996}
+{"source": "mission", "kind": "service_call", "time": 8.4, "service": "prearm_check", "argument": null, "attempt": 2}
+{"source": "mission", "kind": "service_result", "time": 8.4, "service": "prearm_check", "success": false, "detail": "Vehicle is Not Armable"}
+{"source": "mission", "kind": "service_call", "time": 9.4, "service": "prearm_check", "argument": null, "attempt": 3}
+{"source": "mission", "kind": "service_result", "time": 9.4, "service": "prearm_check", "success": false, "detail": "Vehicle is Not Armable"}
+{"source": "mission", "kind": "service_call", "time": 10.4, "service": "prearm_check", "argument": null, "attempt": 4}
+{"source": "mission", "kind": "service_result", "time": 10.4, "service": "prearm_check", "success": false, "detail": "Vehicle is Not Armable"}
+{"source": "mission", "kind": "service_call", "time": 11.4, "service": "prearm_check", "argument": null, "attempt": 5}
+{"source": "mission", "kind": "service_result", "time": 11.4, "service": "prearm_check", "success": false, "detail": "Vehicle is Not Armable"}
+{"source": "mission", "kind": "service_call", "time": 12.4, "service": "prearm_check", "argument": null, "attempt": 6}
+{"source": "mission", "kind": "service_result", "time": 12.4, "service": "prearm_check", "success": false, "detail": "Vehicle is Not Armable"}
+{"source": "mission", "kind": "service_call", "time": 13.4, "service": "prearm_check", "argument": null, "attempt": 7}
+{"source": "mission", "kind": "service_result", "time": 13.4, "service": "prearm_check", "success": true, "detail": "Vehicle is Armable"}
+{"source": "mission", "kind": "state_changed", "time": 13.5, "previous": "prearm_check", "state": "setting_guided", "reason": "prearm check passed"}
+{"source": "mission", "kind": "service_call", "time": 13.600000000000001, "service": "set_guided_mode", "argument": 4, "attempt": 1}
+{"source": "mission", "kind": "service_result", "time": 13.600000000000001, "service": "set_guided_mode", "success": true, "detail": "current mode 4"}
+{"source": "mission", "kind": "state_changed", "time": 13.700000000000001, "previous": "setting_guided", "state": "arming", "reason": "GUIDED mode set"}
+{"source": "mission", "kind": "service_call", "time": 13.8, "service": "arm_motors", "argument": true, "attempt": 1}
+{"source": "mission", "kind": "service_result", "time": 13.8, "service": "arm_motors", "success": true, "detail": ""}
+{"source": "mission", "kind": "mission_started", "time": 13.9, "start": [-0.02062774267523082, -0.0219200165488056], "targets": [[-4.6206277426752305, -0.8219200165488056], [-7.020627742675231, 0.3780799834511944], [-8.22062774267523, 1.0780799834511945], [-6.420627742675231, -0.5219200165488056], [-4.6206277426752305, -1.4219200165488055]], "ground_height": 0.1949991404408521}
+{"source": "mission", "kind": "state_changed", "time": 13.9, "previous": "arming", "state": "taking_off", "reason": "armed"}
+{"source": "mission", "kind": "service_call", "time": 14.0, "service": "takeoff", "argument": 2.0, "attempt": 1}
+{"source": "mission", "kind": "service_result", "time": 14.0, "service": "takeoff", "success": true, "detail": ""}
+{"source": "mission", "kind": "takeoff_completed", "time": 19.200000000000003, "altitude": 1.815431319304039}
+{"source": "mission", "kind": "state_changed", "time": 19.200000000000003, "previous": "taking_off", "state": "planning", "reason": "leg to checkpoint 1"}
+{"source": "mission", "kind": "plan_requested", "time": 19.3, "request_id": 19300000000, "goal": [-4.6206277426752305, -0.8219200165488056], "is_replan": false}
+{"source": "mission", "kind": "state_changed", "time": 19.3, "previous": "planning", "state": "waiting_for_replan", "reason": "planning failed: No path exists between start and goal"}
+{"source": "planner", "kind": "failed", "time": 19.309, "request_id": 19300000000, "is_replan": false, "failure_reason": "No path exists between start and goal", "expanded_cells": 7961, "planning_time_ms": 139.92252700001018, "path_length_m": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 20.3, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 20.400000000000002, "request_id": 20400000000, "goal": [-4.6206277426752305, -0.8219200165488056], "is_replan": false}
+{"source": "planner", "kind": "failed", "time": 20.42, "request_id": 20400000000, "is_replan": false, "failure_reason": "No path exists between start and goal", "expanded_cells": 7961, "planning_time_ms": 165.90410500003827, "path_length_m": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 20.400000000000002, "previous": "planning", "state": "waiting_for_replan", "reason": "planning failed: No path exists between start and goal"}
+{"source": "mission", "kind": "state_changed", "time": 21.400000000000002, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 21.5, "request_id": 21500000000, "goal": [-4.6206277426752305, -0.8219200165488056], "is_replan": false}
+{"source": "planner", "kind": "failed", "time": 21.514000000000003, "request_id": 21500000000, "is_replan": false, "failure_reason": "No path exists between start and goal", "expanded_cells": 7964, "planning_time_ms": 202.8561439999521, "path_length_m": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 21.5, "previous": "planning", "state": "waiting_for_replan", "reason": "planning failed: No path exists between start and goal"}
+{"source": "mission", "kind": "state_changed", "time": 22.5, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 22.6, "request_id": 22600000000, "goal": [-4.6206277426752305, -0.8219200165488056], "is_replan": false}
+{"source": "mission", "kind": "state_changed", "time": 22.6, "previous": "planning", "state": "waiting_for_replan", "reason": "planning failed: No path exists between start and goal"}
+{"source": "planner", "kind": "failed", "time": 22.630000000000003, "request_id": 22600000000, "is_replan": false, "failure_reason": "No path exists between start and goal", "expanded_cells": 8023, "planning_time_ms": 244.14720300001136, "path_length_m": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 23.6, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 23.700000000000003, "request_id": 23700000000, "goal": [-4.6206277426752305, -0.8219200165488056], "is_replan": false}
+{"source": "planner", "kind": "failed", "time": 23.71, "request_id": 23700000000, "is_replan": false, "failure_reason": "No path exists between start and goal", "expanded_cells": 7973, "planning_time_ms": 125.15587299998288, "path_length_m": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 23.700000000000003, "previous": "planning", "state": "waiting_for_replan", "reason": "planning failed: No path exists between start and goal"}
+{"source": "mission", "kind": "state_changed", "time": 24.700000000000003, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 24.8, "request_id": 24800000000, "goal": [-4.6206277426752305, -0.8219200165488056], "is_replan": false}
+{"source": "planner", "kind": "failed", "time": 24.827, "request_id": 24800000000, "is_replan": false, "failure_reason": "No path exists between start and goal", "expanded_cells": 7999, "planning_time_ms": 169.24436099998275, "path_length_m": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 24.8, "previous": "planning", "state": "waiting_for_replan", "reason": "planning failed: No path exists between start and goal"}
+{"source": "mission", "kind": "state_changed", "time": 25.8, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 25.900000000000002, "request_id": 25900000000, "goal": [-4.6206277426752305, -0.8219200165488056], "is_replan": false}
+{"source": "planner", "kind": "failed", "time": 25.921000000000003, "request_id": 25900000000, "is_replan": false, "failure_reason": "No path exists between start and goal", "expanded_cells": 8023, "planning_time_ms": 168.53793300003872, "path_length_m": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 25.900000000000002, "previous": "planning", "state": "waiting_for_replan", "reason": "planning failed: No path exists between start and goal"}
+{"source": "mission", "kind": "state_changed", "time": 26.900000000000002, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 27.0, "request_id": 27000000000, "goal": [-4.6206277426752305, -0.8219200165488056], "is_replan": false}
+{"source": "planner", "kind": "failed", "time": 27.0, "request_id": 27000000000, "is_replan": false, "failure_reason": "No path exists between start and goal", "expanded_cells": 8014, "planning_time_ms": 141.13667899999882, "path_length_m": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 27.0, "previous": "planning", "state": "waiting_for_replan", "reason": "planning failed: No path exists between start and goal"}
+{"source": "mission", "kind": "state_changed", "time": 28.0, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 28.1, "request_id": 28100000000, "goal": [-4.6206277426752305, -0.8219200165488056], "is_replan": false}
+{"source": "planner", "kind": "failed", "time": 28.200000000000003, "request_id": 28100000000, "is_replan": false, "failure_reason": "No path exists between start and goal", "expanded_cells": 7967, "planning_time_ms": 309.15353300002835, "path_length_m": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 28.200000000000003, "previous": "planning", "state": "waiting_for_replan", "reason": "planning failed: No path exists between start and goal"}
+{"source": "mission", "kind": "state_changed", "time": 29.200000000000003, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 29.3, "request_id": 29300000000, "goal": [-4.6206277426752305, -0.8219200165488056], "is_replan": false}
+{"source": "planner", "kind": "failed", "time": 29.3, "request_id": 29300000000, "is_replan": false, "failure_reason": "No path exists between start and goal", "expanded_cells": 7979, "planning_time_ms": 155.9849490000147, "path_length_m": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 29.3, "previous": "planning", "state": "waiting_for_replan", "reason": "planning failed: No path exists between start and goal"}
+{"source": "mission", "kind": "state_changed", "time": 30.3, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 30.400000000000002, "request_id": 30400000000, "goal": [-4.6206277426752305, -0.8219200165488056], "is_replan": false}
+{"source": "planner", "kind": "failed", "time": 30.402, "request_id": 30400000000, "is_replan": false, "failure_reason": "No path exists between start and goal", "expanded_cells": 7983, "planning_time_ms": 149.57748900002343, "path_length_m": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 30.400000000000002, "previous": "planning", "state": "waiting_for_replan", "reason": "planning failed: No path exists between start and goal"}
+{"source": "mission", "kind": "state_changed", "time": 31.400000000000002, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 31.500000000000004, "request_id": 31500000000, "goal": [-4.6206277426752305, -0.8219200165488056], "is_replan": false}
+{"source": "planner", "kind": "failed", "time": 31.507, "request_id": 31500000000, "is_replan": false, "failure_reason": "No path exists between start and goal", "expanded_cells": 7988, "planning_time_ms": 147.47800399999278, "path_length_m": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 31.500000000000004, "previous": "planning", "state": "waiting_for_replan", "reason": "planning failed: No path exists between start and goal"}
+{"source": "mission", "kind": "state_changed", "time": 32.6, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 32.7, "request_id": 32700000000, "goal": [-4.6206277426752305, -0.8219200165488056], "is_replan": false}
+{"source": "planner", "kind": "failed", "time": 32.707, "request_id": 32700000000, "is_replan": false, "failure_reason": "No path exists between start and goal", "expanded_cells": 8012, "planning_time_ms": 142.59235100001888, "path_length_m": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 32.7, "previous": "planning", "state": "waiting_for_replan", "reason": "planning failed: No path exists between start and goal"}
+{"source": "mission", "kind": "state_changed", "time": 33.7, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 33.800000000000004, "request_id": 33800000000, "goal": [-4.6206277426752305, -0.8219200165488056], "is_replan": false}
+{"source": "planner", "kind": "failed", "time": 33.800000000000004, "request_id": 33800000000, "is_replan": false, "failure_reason": "No path exists between start and goal", "expanded_cells": 7983, "planning_time_ms": 136.16223900004343, "path_length_m": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 33.800000000000004, "previous": "planning", "state": "waiting_for_replan", "reason": "planning failed: No path exists between start and goal"}
+{"source": "mission", "kind": "failsafe", "time": 34.300000000000004, "reason": "no path within the replanning timeout"}
+{"source": "mission", "kind": "state_changed", "time": 34.300000000000004, "previous": "waiting_for_replan", "state": "failsafe_landing", "reason": "no path within the replanning timeout"}
+{"source": "mission", "kind": "service_call", "time": 34.400000000000006, "service": "set_land_mode", "argument": 9, "attempt": 1}
+{"source": "mission", "kind": "service_result", "time": 34.400000000000006, "service": "set_land_mode", "success": true, "detail": "current mode 9"}
+{"source": "mission", "kind": "mission_finished", "time": 48.0, "success": false, "waypoints_reached": 0, "skipped_waypoints": [], "replan_count": 0}
+{"source": "mission", "kind": "state_changed", "time": 48.0, "previous": "failsafe_landing", "state": "failed", "reason": "failsafe landing finished, disarmed"}
