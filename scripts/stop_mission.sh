@@ -3,7 +3,7 @@
 # Nodes are matched by their exact process names (pkill -x), the launch by a "[x]yz" pattern
 # that never matches the shell running this script.
 MISSION_PROCESSES=(mission_manager planner path_follower safety_monitor mission_logger
-                   obstacle_placer sensor_relay)
+                   obstacle_placer sensor_relay demo_visualizer)
 for name in "${MISSION_PROCESSES[@]}"; do
     pkill -INT -x "$name" 2>/dev/null
 done

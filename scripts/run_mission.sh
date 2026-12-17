@@ -1,10 +1,18 @@
 #!/usr/bin/env bash
 # One command for a whole run (NFR-1): simulation, SLAM, the mission nodes, the scenario.
-# Usage: ./scripts/run_mission.sh SCENARIO [--gui | --gui-software] [--stop-at-end]
+# Usage: ./scripts/run_mission.sh SCENARIO [--gui | --gui-panels | --gui-demo] [--gui-software]
+#                                 [--light-world] [--gui-engine=E] [--demo-view]
+#                                 [--camera VIEW] [--windows LAYOUT] [--stop-at-end]
 #                                 [--timeout SECONDS] [--obstacle X Y] [--leg N]
 #                                 [--output-root DIR]
 #   SCENARIO       scenario name (file config/scenarios/<name>.yaml) or a path to a file
-#   --gui...       open the Gazebo window (see start_sim.sh)
+#   --gui...       open the Gazebo window; --gui-demo: light window for the video, and
+#                  --light-world, --gui-engine=E (see start_sim.sh)
+#   --demo-view    open RViz with the demo layers (node demo_visualizer, config/demo.rviz):
+#                  SLAM map, margin zone, LiDAR, current/first/replanned paths, track,
+#                  checkpoints, obstacle
+#   --camera VIEW  point the Gazebo camera when the window is up (scripts/demo_camera.sh)
+#   --windows L    arrange the Gazebo and RViz windows (scripts/demo_windows.sh, WSLg only)
 #   --stop-at-end  stop the simulation when the mission has finished
 #   --timeout      wall-clock limit for the whole run, default 3600 s
 #   --obstacle X Y centre of the scenario obstacle in the Gazebo world frame, m (scenarios
@@ -26,9 +34,15 @@ RUN_TIMEOUT=3600
 OBSTACLE=()
 OBSTACLE_LEG=""
 OUTPUT_ROOT="$REPO_ROOT/experiments"
+DEMO_VIEW=false
+CAMERA_VIEW=""
+WINDOW_LAYOUT=""
 while [ $# -gt 0 ]; do
     case "$1" in
-        --gui|--gui-software) SIM_ARGS+=("$1") ;;
+        --gui|--gui-software|--gui-gpu|--gui-panels|--gui-demo|--light-world|--gui-engine=*) SIM_ARGS+=("$1") ;;
+        --demo-view) DEMO_VIEW=true ;;
+        --camera) CAMERA_VIEW="$2"; shift ;;
+        --windows) WINDOW_LAYOUT="$2"; shift ;;
         --stop-at-end) STOP_AT_END=true ;;
         --timeout) RUN_TIMEOUT="$2"; shift ;;
         --obstacle) OBSTACLE=("$2" "$3"); shift 2 ;;
@@ -57,6 +71,26 @@ set -u
 "$REPO_ROOT/scripts/stop_mission.sh" > /dev/null  # no node of a previous run may survive
 "$REPO_ROOT/scripts/start_sim.sh" "${SIM_ARGS[@]}"
 "$REPO_ROOT/scripts/wait_for_sim.sh"
+if [ -n "$CAMERA_VIEW" ]; then
+    "$REPO_ROOT/scripts/demo_camera.sh" "$CAMERA_VIEW" --wait 120 || true
+fi
+if [ "$DEMO_VIEW" = true ]; then
+    # Started before the mission, so the visualizer sees the mission_started event.
+    SHARE="$REPO_ROOT/install/uav_mission/share/uav_mission"
+    VIEW_ENV="source '$REPO_ROOT/scripts/sim_env.sh'; set +u; source '$REPO_ROOT/install/setup.bash'"
+    tmux new-window -t sim -n demo_view -c "$SIM_LOG_DIR" \
+        "bash -c \"$VIEW_ENV; ros2 run uav_mission demo_visualizer --ros-args \
+--params-file '$SHARE/config/mission.yaml' -p use_sim_time:=true; exec bash\""
+    tmux new-window -t sim -n rviz -c "$SIM_LOG_DIR" \
+        "bash -c \"$VIEW_ENV; '$REPO_ROOT/scripts/rviz_window.sh' \
+'$SHARE/config/demo.rviz' '$WINDOW_LAYOUT' 2>&1 \
+| tee '$SIM_LOG_DIR/rviz_demo.log'; exec bash\""
+    echo "Demo view: RViz with config/demo.rviz (tmux windows demo_view, rviz)"
+    sleep 8
+fi
+if [ -n "$WINDOW_LAYOUT" ]; then
+    "$REPO_ROOT/scripts/demo_windows.sh" "$WINDOW_LAYOUT" || true
+fi
 
 STAMP="$(date +%Y%m%d_%H%M%S)"
 OVERRIDES_FILE="$REPO_ROOT/install/uav_mission/share/uav_mission/config/no_overrides.yaml"

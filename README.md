@@ -54,10 +54,15 @@ matplotlib, і складає робочий простір до `ardupilot_gz_b
 
 ### 2.3 Особливості WSL2
 
-- **Рендеринг.** GPU у WSL2 видно через драйвер Mesa D3D12 (OpenGL 4.2), на якому Gazebo
-  Harmonic падає при створенні контексту рендерингу (GPU LiDAR сервера і вікно GUI).
-  Тому скрипти рендерять програмно (`LIBGL_ALWAYS_SOFTWARE=1`): сервер завжди, вікно — з
-  ключем `--gui-software` (`--gui` пробує GPU і лишений для нативного Linux).
+- **Рендеринг.** Сервер симуляції завжди рендерить LiDAR на процесорі
+  (`LIBGL_ALWAYS_SOFTWARE=1`). Вікно Gazebo відкриває `scripts/gui_window.sh`: перевіряє
+  драйвер GPU (`glxinfo`, 4 с `glxgears`; пакет `mesa-utils`), бере GPU, якщо він працює, інакше
+  процесор; якщо вікно на GPU впало, воно відкривається знову на процесорі. `--gui-software` —
+  одразу процесор. Що вибрано, видно в журналі вікна (`Gazebo window rendering: ...`).
+  На AMD Radeon (D3D12, OpenGL 4.2, драйвер Windows 27.20.11044.7) перевірка не проходить:
+  сервер з `gpu_lidar`, вікно (ogre2 і ogre) і `glxgears` падають за кілька секунд з
+  Mesa 23.2.1 і 25.0.7. Mesa 25 без `GALLIUM_DRIVER=d3d12` мовчки бере llvmpipe (процесор),
+  тому вікно без `LIBGL_ALWAYS_SOFTWARE` відкривається, але не на GPU.
 - **Шляхи моделей.** `iris_maze.launch.py` передає robot_state_publisher модель з URI
   `package://ardupilot_gazebo/models/...`; без `$ARDU_WS/install/<pkg>/share` у `SDF_PATH` і
   `GZ_SIM_RESOURCE_PATH` дрон не з'являється. Це виправляє `scripts/sim_env.sh`.
@@ -99,7 +104,15 @@ source install/setup.bash
 
 | Ключ | Призначення |
 |---|---|
-| `--gui-software` | вікно Gazebo (програмний рендеринг, WSL2); `--gui` — з GPU (нативний Linux) |
+| `--gui` | вікно Gazebo: на GPU, якщо драйвер працює, інакше на процесорі |
+| `--gui-software` | вікно Gazebo на процесорі, без спроби GPU; поєднується з `--gui-panels` і `--gui-demo` |
+| `--gui-panels` | те саме, що `--gui`, з панелями Component Inspector і Entity Tree; розмір під ліву частину екрана 1920 × 1080 (`GUI_WIDTH`, `GUI_HEIGHT`) |
+| `--gui-demo` | полегшене вікно Gazebo для відео: 1280 × 720, мінімум панелей, світ без неба і тіней |
+| `--light-world` | світ без неба і тіней (без вікна або з будь-яким вікном) |
+| `--gui-engine=E` | рушій рендерингу вікна: `ogre2` (типово) або `ogre` |
+| `--camera VIEW` | камера вікна Gazebo після старту: `top`, `overview`, `leg1`, `follow` (`scripts/demo_camera.sh`) |
+| `--demo-view` | вузол `demo_visualizer` і RViz з `config/demo.rviz` |
+| `--windows L` | розкласти вікна на екрані Windows: `side`, `gazebo`, `rviz` (`scripts/demo_windows.sh`) |
 | `--obstacle X Y` | координати перешкоди сценарію (світова система Gazebo) замість типових |
 | `--leg N` | перешкода на ділянці N (від точки N−1 до N): з'являється, поки дрон зависає в точці N−1 (N = 1 — через 1 с після початку ділянки) |
 | `--stop-at-end` | зупинити симуляцію після запису журналу |
@@ -135,6 +148,48 @@ python3 scripts/plot_run.py experiments/t4_dynamic_obstacle/<запуск>  # к
 ```
 
 ## 5. Демонстрація з вікном Gazebo і перешкода з довільними координатами
+
+### Демо-режим для відео (одна команда)
+
+```bash
+./scripts/demo_t4.sh 6.2 1.2                 # Т4 з ящиком у (X; Y); також --leg N
+./scripts/demo_t4.sh 6.2 1.2 --gui-software  # вікно Gazebo на процесорі, без перевірки GPU
+./scripts/demo_t4.sh 6.2 1.2 --no-gazebo     # лише RViz
+python3 scripts/show_run.py <каталог запуску> # показники і події (каталог друкує demo_t4.sh)
+python3 scripts/plot_run.py <каталог запуску> --out <каталог запуску>/map.png
+./scripts/stop_mission.sh
+```
+
+`demo_t4.sh` запускає Т4 з вікном Gazebo (панелі Component Inspector і Entity Tree праворуч;
+камера сама летить за дроном ззаду і зверху, інший вигляд — `--camera top|overview|leg1`,
+`scripts/demo_camera.sh`), вузол `demo_visualizer` і RViz з
+`config/demo.rviz` (карта SLAM, зона відступу, поточний, перший і перебудовані шляхи, точки з
+колом допуску, ящик, трек, точки LiDAR) і розкладає вікна на екрані Windows (`scripts/demo_windows.sh`).
+Якщо RViz завис, `scripts/rviz_window.sh` за 6 с відкриває його знову.
+Журнал пишеться в `~/.ros/uav_coursework/demo_runs/`, а не в `experiments/`, тож таблиці не
+змінюються. Симуляція лишається після посадки, щоб кінцевий кадр був на екрані.
+
+Типовий вигляд `demo_t4.sh 6.2 1.2` (слідкуюча камера, бічні панелі, RViz поруч; Mesa 25.0.7,
+вікно на процесорі; один політ): RTF 0,32, політ від зльоту до посадки 156 с, Gazebo
+2,2 кадра/с, RViz 15 кадрів/с; від команди до зльоту 56 с.
+
+Порівняння варіантів (програмний рендеринг, Mesa 23.2.1, нерухома камера `top`, вікно без бічних
+панелей; один політ Т4 на варіант, ділянка від зльоту до посадки; RTF = час симуляції /
+реальний час). Виміряно іншого дня, тож з числами вище напряму не порівнюється:
+
+| Варіант | RTF | Реальний час польоту, с | CPU вікна Gazebo / RViz, % |
+|---|---|---|---|
+| без вікон | 0,28 | 181 | — |
+| вікно Gazebo (`--gui-software`), на передньому плані | 0,22; 0,22 | 233; 232 | 136; 130 |
+| полегшене вікно (`--light`, `gazebo_gui_demo.config`) | 0,18; 0,20 | 277; 255 | 118; 127 |
+| полегшене вікно, рушій `ogre` | 0,17 | 304 | 201 |
+| лише RViz (`--no-gazebo`) | 0,21 | 245 | — / 16 |
+| Gazebo (`--light`) + RViz поруч | 0,19 | 270 | 88 / 24 |
+
+Вікно, закрите іншими вікнами, WSLg не рендерить (RTF як без вікон). Вікно Gazebo оновлюється
+≈ 3 кадри/с, RViz — 15 кадрів/с; полегшена конфігурація не пришвидшила симуляцію, тому
+типовою є стандартна (`--light` лишено як опцію). Для відео найплавніше зображення дає RViz:
+у ньому видно оновлення карти і перебудову шляху.
 
 ```bash
 ./scripts/run_mission.sh t4_dynamic_obstacle --gui-software --obstacle X Y
@@ -188,7 +243,7 @@ P3 (0,2; 2,9), P4 (2,0; 1,3), P5 (3,8; 0,4). Обмеження:
 - **`uav_mission.core` — 100 %** (обов'язково, інакше скрипт завершується з помилкою). У
   `core/` уся логіка без ROS: планування, карта, слідування, автомат станів місії, безпека,
   метрики, журнал, сценарії. Тести — чистий Python, без симулятора.
-- **увесь пакет `uav_mission` — 99 %** (2895 операторів, 29 не виконано). Решта — модулі
+- **увесь пакет `uav_mission` — 99 %** (3118 операторів, 30 не виконано; 349 тестів). Решта — модулі
   `uav_mission/nodes/`, яким потрібен ROS 2: тонкі обгортки вузлів (підписки, публікації,
   таймери, клієнти сервісів, TF). Вони перевіряються тестами `test/nodes/`, які створюють
   справжні вузли rclpy в окремому домені DDS (`ROS_DOMAIN_ID=87`) і обмінюються з ними
@@ -207,6 +262,7 @@ P3 (0,2; 2,9), P4 (2,0; 1,3), P5 (3,8; 0,4). Обмеження:
 | `mission_logger` | журнал, телеметрія, звіт таблиці 7, шляхи, фінальна карта | `mission_logbook`, `mission_metrics`, `map_export` |
 | `obstacle_placer` | створює перешкоди сценарію в Gazebo за тригером | `scenario_obstacles`, `scenario_triggers` |
 | `sensor_relay` | ретранслює теми датчиків місії і обриває їх за тригером (сценарії втрати даних) | `sensor_dropout`, `scenario_triggers` |
+| `demo_visualizer` | лише демонстрація (`scripts/demo_t4.sh`): шари RViz — зона відступу, перший і перебудовані шляхи, точки з колом допуску, перешкода, трек; на місію не впливає | `demo_view` |
 
 Теми (назви — параметри `topics.*`): `/mission/state` (std_msgs/String, latched),
 `/mission/goal` (geometry_msgs/PoseStamped), `/planner/path` (nav_msgs/Path),
@@ -296,15 +352,24 @@ scripts/
   gazebo_snapshots.py      знімки вікна Gazebo в обрані моменти місії
   summarize_runs.py        таблиця запусків з відстанню треку до стін
   check_start_pose.py      перевірка маршруту відносно стін для точки старту
+  demo_t4.sh               демонстрація Т4 однією командою (розділ 5)
+  demo_camera.sh           камера вікна Gazebo: overview / top / follow / leg1
+  gui_window.sh            вікно Gazebo: GPU, якщо драйвер працює, інакше процесор
+  rviz_window.sh           RViz демо-режиму, перезапуск при зависанні
+  demo_windows.sh          розкладка вікон Gazebo і RViz на екрані Windows (WSLg)
+  show_run.py              показники і ключові події одного запуску
 src/uav_mission/
   config/                  mission.yaml, scenarios/*.yaml, simulation.yaml, cartographer.lua,
-                           gazebo_gui.config (вікно 1600 × 1000), no_overrides.yaml
+                           gazebo_gui.config (вікно 1600 × 1000), gazebo_gui_demo.config
+                           (полегшене вікно), gazebo_gui_panels.config (бічні панелі), demo.rviz, no_overrides.yaml
   launch/                  mission.launch.py (SLAM + вузли), slam.launch.py
   uav_mission/core/        логіка без ROS (100 % покриття)
   uav_mission/nodes/       вузли ROS 2 (тонкі обгортки) і node_support
   test/core/, test/nodes/  тести pytest
 experiments/               журнали запусків (каталог на запуск), summary/ (CSV, JSON),
                            figures/ (графіки, рисунки карт, знімки Gazebo)
+                           leg_obstacles/ (перешкода на ділянках 2–5, таблиця 3.8 записки;
+                           build_report.py їх не враховує)
 ```
 
 Модулі `uav_mission/core`:
@@ -327,6 +392,7 @@ experiments/               журнали запусків (каталог на 
 | `mission_config` | типізована перевірена конфігурація з параметрів ROS 2 |
 | `scenario_triggers`, `scenario_obstacles`, `sensor_dropout` | тригери, перешкоди і втрата даних сценаріїв |
 | `frames` | 2D-перетворення, пози з повідомлень, кут ↔ кватерніон |
+| `demo_view` | дані для RViz у демонстрації: шар зони відступу, історія шляхів з ознакою перебудови, трек |
 
 ## 11. Джерела і запозичені фрагменти
 
@@ -338,7 +404,9 @@ experiments/               журнали запусків (каталог на 
 - ArduPilot, системи координат команди швидкості DDS:
   `libraries/AP_DDS/AP_DDS_ExternalControl.cpp`, <https://github.com/ArduPilot/ardupilot>
 - `config/gazebo_gui.config` — типовий `gui.config` Gazebo Sim 8 (gz-sim8) зі зміненим
-  розміром вікна і двома вилученими панелями.
+  розміром вікна і двома вилученими панелями; `config/gazebo_gui_demo.config` — той самий
+  файл з меншим вікном, мінімумом панелей і стандартними плагінами CameraTracking,
+  WorldStats, CameraFps.
 - Обхід клітин відрізка (supercover): A. Patel, «Line drawing on a grid», Red Blob Games,
   <https://www.redblobgames.com/grids/line-drawing/>.
 - Діагональна (octile) евристика: A. Patel, «Heuristics», Amit's A* pages,
