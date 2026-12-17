@@ -29,6 +29,8 @@ import matplotlib.pyplot as plt  # noqa: E402
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCENARIO_DIR = os.path.join(REPO_ROOT, 'src', 'uav_mission', 'config', 'scenarios')
 OUTPUT_DIRECTORIES = ('summary', 'figures')
+# Demonstration runs kept for the note (obstacle on legs 2-5), not part of the T1-T5 tables.
+SEPARATE_DIRECTORIES = ('leg_obstacles',)
 STUDIED_PARAMETER = 'waypoint.acceptance_tolerance'
 LANDING_STATES = ('landing', 'failsafe_landing')
 # Emergency scenarios succeed when the vehicle ends in a safe state, not the mission.
@@ -196,7 +198,7 @@ def collect(root):
     rows = []
     for metrics_path in sorted(glob.glob(os.path.join(root, '*', '*', 'metrics.json'))):
         scenario_dir = os.path.basename(os.path.dirname(os.path.dirname(metrics_path)))
-        if scenario_dir in OUTPUT_DIRECTORIES:
+        if scenario_dir in OUTPUT_DIRECTORIES + SEPARATE_DIRECTORIES:
             continue
         rows.append(run_row(os.path.dirname(metrics_path)))
     return rows

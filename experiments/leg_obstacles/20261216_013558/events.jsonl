@@ -1,0 +1,83 @@
+{"source": "mission", "kind": "system_ready", "time": 6.7}
+{"source": "mission", "kind": "state_changed", "time": 6.7, "previous": "waiting_for_system", "state": "prearm_check", "reason": "topics, services, nodes and TF available"}
+{"source": "mission", "kind": "service_call", "time": 6.800000000000001, "service": "prearm_check", "argument": null, "attempt": 1}
+{"source": "mission", "kind": "service_result", "time": 6.800000000000001, "service": "prearm_check", "success": false, "detail": "Vehicle is Not Armable"}
+{"source": "mission", "kind": "service_call", "time": 7.800000000000001, "service": "prearm_check", "argument": null, "attempt": 2}
+{"source": "mission", "kind": "service_result", "time": 7.800000000000001, "service": "prearm_check", "success": false, "detail": "Vehicle is Not Armable"}
+{"source": "mission", "kind": "service_call", "time": 8.8, "service": "prearm_check", "argument": null, "attempt": 3}
+{"source": "mission", "kind": "service_result", "time": 8.8, "service": "prearm_check", "success": false, "detail": "Vehicle is Not Armable"}
+{"source": "mission", "kind": "service_call", "time": 9.8, "service": "prearm_check", "argument": null, "attempt": 4}
+{"source": "mission", "kind": "service_result", "time": 9.8, "service": "prearm_check", "success": false, "detail": "Vehicle is Not Armable"}
+{"source": "mission", "kind": "service_call", "time": 10.8, "service": "prearm_check", "argument": null, "attempt": 5}
+{"source": "mission", "kind": "service_result", "time": 10.8, "service": "prearm_check", "success": false, "detail": "Vehicle is Not Armable"}
+{"source": "mission", "kind": "service_call", "time": 11.8, "service": "prearm_check", "argument": null, "attempt": 6}
+{"source": "mission", "kind": "service_result", "time": 11.8, "service": "prearm_check", "success": false, "detail": "Vehicle is Not Armable"}
+{"source": "mission", "kind": "service_call", "time": 12.8, "service": "prearm_check", "argument": null, "attempt": 7}
+{"source": "mission", "kind": "service_result", "time": 12.8, "service": "prearm_check", "success": false, "detail": "Vehicle is Not Armable"}
+{"source": "mission", "kind": "service_call", "time": 13.8, "service": "prearm_check", "argument": null, "attempt": 8}
+{"source": "mission", "kind": "service_result", "time": 13.8, "service": "prearm_check", "success": true, "detail": "Vehicle is Armable"}
+{"source": "mission", "kind": "state_changed", "time": 13.9, "previous": "prearm_check", "state": "setting_guided", "reason": "prearm check passed"}
+{"source": "mission", "kind": "service_call", "time": 14.0, "service": "set_guided_mode", "argument": 4, "attempt": 1}
+{"source": "mission", "kind": "service_result", "time": 14.0, "service": "set_guided_mode", "success": true, "detail": "current mode 4"}
+{"source": "mission", "kind": "state_changed", "time": 14.100000000000001, "previous": "setting_guided", "state": "arming", "reason": "GUIDED mode set"}
+{"source": "mission", "kind": "service_call", "time": 14.200000000000001, "service": "arm_motors", "argument": true, "attempt": 1}
+{"source": "mission", "kind": "service_result", "time": 14.200000000000001, "service": "arm_motors", "success": true, "detail": ""}
+{"source": "mission", "kind": "mission_started", "time": 14.3, "start": [0.017219790195072804, 0.014835626820734582], "targets": [[-4.582780209804927, -0.7851643731792655], [-6.982780209804927, 0.4148356268207346], [-8.182780209804926, 1.1148356268207347], [-6.3827802098049276, -0.4851643731792654], [-4.582780209804927, -1.3851643731792653]], "ground_height": 0.1949991404408521}
+{"source": "mission", "kind": "state_changed", "time": 14.3, "previous": "arming", "state": "taking_off", "reason": "armed"}
+{"source": "mission", "kind": "service_call", "time": 14.4, "service": "takeoff", "argument": 2.0, "attempt": 1}
+{"source": "mission", "kind": "service_result", "time": 14.4, "service": "takeoff", "success": true, "detail": ""}
+{"source": "mission", "kind": "takeoff_completed", "time": 19.700000000000003, "altitude": 1.8658182721775787}
+{"source": "mission", "kind": "state_changed", "time": 19.700000000000003, "previous": "taking_off", "state": "planning", "reason": "leg to checkpoint 1"}
+{"source": "mission", "kind": "plan_requested", "time": 19.8, "request_id": 19800000000, "goal": [-4.582780209804927, -0.7851643731792655], "is_replan": false}
+{"source": "planner", "kind": "planned", "time": 19.8, "request_id": 19800000000, "is_replan": false, "failure_reason": "", "expanded_cells": 288, "planning_time_ms": 15.922631999274017, "path_length_m": 4.696719916670034}
+{"source": "mission", "kind": "state_changed", "time": 19.8, "previous": "planning", "state": "following_path", "reason": "path to checkpoint 1 (4.70 m)"}
+{"source": "mission", "kind": "waypoint_reached", "time": 29.1, "index": 1, "target": [-4.582780209804927, -0.7851643731792655], "actual": [-4.516173097588345, -0.787074776999046], "error": 0.06663450337915781, "goal_shift": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 29.1, "previous": "following_path", "state": "holding_at_waypoint", "reason": "checkpoint 1 reached, error 0.067 m"}
+{"source": "mission", "kind": "state_changed", "time": 30.1, "previous": "holding_at_waypoint", "state": "planning", "reason": "leg to checkpoint 2"}
+{"source": "mission", "kind": "plan_requested", "time": 30.200000000000003, "request_id": 30200000000, "goal": [-6.982780209804927, 0.4148356268207346], "is_replan": false}
+{"source": "planner", "kind": "planned", "time": 30.200000000000003, "request_id": 30200000000, "is_replan": false, "failure_reason": "", "expanded_cells": 190, "planning_time_ms": 13.419406997854821, "path_length_m": 2.700385207733528}
+{"source": "mission", "kind": "state_changed", "time": 30.200000000000003, "previous": "planning", "state": "following_path", "reason": "path to checkpoint 2 (2.70 m)"}
+{"source": "mission", "kind": "waypoint_reached", "time": 36.2, "index": 2, "target": [-6.982780209804927, 0.4148356268207346], "actual": [-6.926448416410808, 0.3811780711282333], "error": 0.06562089607885267, "goal_shift": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 36.2, "previous": "following_path", "state": "holding_at_waypoint", "reason": "checkpoint 2 reached, error 0.066 m"}
+{"source": "scenario", "kind": "obstacle_requested", "time": 36.301, "name": "t4_box", "centre_world": [0.4, 1.95], "size": [0.5, 0.5, 4.0], "trigger": "holding", "trigger_leg": 2, "drone_world": [1.4468501138205137, 2.1735392220809184], "footprint_map": [[-8.24999999999975, -0.10000000000000009], [-7.7499999999997495, 0.40000000000000013]], "warnings": ["0.80 m from the drone, inside the margin zone (0.80 m)", "checkpoint 2 is 0.77 m from the box, inside the planning zone (0.80 m): it is approached from the nearest free cell", "checkpoint 3 is 0.71 m from the box, inside the planning zone (0.80 m): it is approached from the nearest free cell"]}
+{"source": "scenario", "kind": "obstacle_created", "time": 36.5, "name": "t4_box", "success": true, "detail": "data: true"}
+{"source": "mission", "kind": "state_changed", "time": 37.2, "previous": "holding_at_waypoint", "state": "planning", "reason": "leg to checkpoint 3"}
+{"source": "mission", "kind": "plan_requested", "time": 37.300000000000004, "request_id": 37300000000, "goal": [-8.182780209804926, 1.1148356268207347], "is_replan": false}
+{"source": "planner", "kind": "planned", "time": 37.300000000000004, "request_id": 37300000000, "is_replan": false, "failure_reason": "", "expanded_cells": 89, "planning_time_ms": 12.17736200123909, "path_length_m": 1.837489026257892}
+{"source": "mission", "kind": "state_changed", "time": 37.300000000000004, "previous": "planning", "state": "following_path", "reason": "path to checkpoint 3 (1.84 m)"}
+{"source": "planner", "kind": "path_blocked", "time": 38.0, "request_id": 37300000000, "is_replan": false, "failure_reason": "segment 5 crosses blocked cell (82, 65)", "expanded_cells": 0, "planning_time_ms": 0.0, "path_length_m": 0.0}
+{"source": "mission", "kind": "replan_triggered", "time": 38.0, "reason": "path blocked: segment 5 crosses blocked cell (82, 65)", "replan_count": 1}
+{"source": "mission", "kind": "state_changed", "time": 38.0, "previous": "following_path", "state": "waiting_for_replan", "reason": "path blocked: segment 5 crosses blocked cell (82, 65)"}
+{"source": "mission", "kind": "state_changed", "time": 39.0, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 39.1, "request_id": 39100000000, "goal": [-8.182780209804926, 1.1148356268207347], "is_replan": true}
+{"source": "mission", "kind": "goal_moved", "time": 39.1, "index": 3, "target": [-8.182780209804926, 1.1148356268207347], "path_end": [-8.177253675088288, 1.208571687713265], "shift": 0.09389883757332877}
+{"source": "planner", "kind": "planned", "time": 39.1, "request_id": 39100000000, "is_replan": true, "failure_reason": "", "expanded_cells": 51, "planning_time_ms": 14.094621001277119, "path_length_m": 1.6671868236020089}
+{"source": "mission", "kind": "state_changed", "time": 39.1, "previous": "planning", "state": "following_path", "reason": "path to checkpoint 3 (1.67 m)"}
+{"source": "mission", "kind": "waypoint_reached", "time": 45.5, "index": 3, "target": [-8.182780209804926, 1.1148356268207347], "actual": [-8.096934518467014, 1.2271645076385256], "error": 0.14137630702158538, "goal_shift": 0.09389883757332877}
+{"source": "mission", "kind": "state_changed", "time": 45.5, "previous": "following_path", "state": "holding_at_waypoint", "reason": "checkpoint 3 reached, error 0.141 m"}
+{"source": "mission", "kind": "state_changed", "time": 46.5, "previous": "holding_at_waypoint", "state": "planning", "reason": "leg to checkpoint 4"}
+{"source": "mission", "kind": "plan_requested", "time": 46.6, "request_id": 46600000000, "goal": [-6.3827802098049276, -0.4851643731792654], "is_replan": false}
+{"source": "mission", "kind": "state_changed", "time": 46.6, "previous": "planning", "state": "following_path", "reason": "path to checkpoint 4 (2.72 m)"}
+{"source": "planner", "kind": "planned", "time": 46.6, "request_id": 46600000000, "is_replan": false, "failure_reason": "", "expanded_cells": 131, "planning_time_ms": 18.48633099871222, "path_length_m": 2.716351022748327}
+{"source": "planner", "kind": "path_blocked", "time": 48.0, "request_id": 46600000000, "is_replan": false, "failure_reason": "segment 3 crosses blocked cell (76, 88)", "expanded_cells": 0, "planning_time_ms": 0.0, "path_length_m": 0.0}
+{"source": "mission", "kind": "replan_triggered", "time": 48.0, "reason": "path blocked: segment 3 crosses blocked cell (76, 88)", "replan_count": 2}
+{"source": "mission", "kind": "state_changed", "time": 48.0, "previous": "following_path", "state": "waiting_for_replan", "reason": "path blocked: segment 3 crosses blocked cell (76, 88)"}
+{"source": "mission", "kind": "state_changed", "time": 49.0, "previous": "waiting_for_replan", "state": "planning", "reason": "retry planning"}
+{"source": "mission", "kind": "plan_requested", "time": 49.1, "request_id": 49100000000, "goal": [-6.3827802098049276, -0.4851643731792654], "is_replan": true}
+{"source": "planner", "kind": "planned", "time": 49.1, "request_id": 49100000000, "is_replan": true, "failure_reason": "", "expanded_cells": 149, "planning_time_ms": 24.21493499787175, "path_length_m": 2.2344210556130917}
+{"source": "mission", "kind": "state_changed", "time": 49.1, "previous": "planning", "state": "following_path", "reason": "path to checkpoint 4 (2.23 m)"}
+{"source": "logger", "kind": "obstacle_on_map", "time": 50.907000000000004, "name": "t4_box", "delay_s": 14.606000000000002}
+{"source": "mission", "kind": "waypoint_reached", "time": 55.900000000000006, "index": 4, "target": [-6.3827802098049276, -0.4851643731792654], "actual": [-6.420400475906238, -0.3969178616150837], "error": 0.09593086690310193, "goal_shift": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 55.900000000000006, "previous": "following_path", "state": "holding_at_waypoint", "reason": "checkpoint 4 reached, error 0.096 m"}
+{"source": "mission", "kind": "state_changed", "time": 56.900000000000006, "previous": "holding_at_waypoint", "state": "planning", "reason": "leg to checkpoint 5"}
+{"source": "mission", "kind": "plan_requested", "time": 57.0, "request_id": 57000000000, "goal": [-4.582780209804927, -1.3851643731792653], "is_replan": false}
+{"source": "mission", "kind": "state_changed", "time": 57.0, "previous": "planning", "state": "following_path", "reason": "path to checkpoint 5 (2.05 m)"}
+{"source": "planner", "kind": "planned", "time": 57.0, "request_id": 57000000000, "is_replan": false, "failure_reason": "", "expanded_cells": 303, "planning_time_ms": 38.51110400137259, "path_length_m": 2.050957505404227}
+{"source": "mission", "kind": "waypoint_reached", "time": 61.900000000000006, "index": 5, "target": [-4.582780209804927, -1.3851643731792653], "actual": [-4.626532797620952, -1.358455967444088], "error": 0.051260392873190265, "goal_shift": 0.0}
+{"source": "mission", "kind": "state_changed", "time": 61.900000000000006, "previous": "following_path", "state": "holding_at_waypoint", "reason": "checkpoint 5 reached, error 0.051 m"}
+{"source": "mission", "kind": "state_changed", "time": 62.900000000000006, "previous": "holding_at_waypoint", "state": "landing", "reason": "last checkpoint reached"}
+{"source": "mission", "kind": "service_call", "time": 63.00000000000001, "service": "set_land_mode", "argument": 9, "attempt": 1}
+{"source": "mission", "kind": "service_result", "time": 63.00000000000001, "service": "set_land_mode", "success": true, "detail": "current mode 9"}
+{"source": "mission", "kind": "state_changed", "time": 63.1, "previous": "landing", "state": "waiting_for_landing", "reason": "LAND mode set"}
+{"source": "mission", "kind": "mission_finished", "time": 69.4, "success": true, "waypoints_reached": 5, "skipped_waypoints": [], "replan_count": 2}
+{"source": "mission", "kind": "state_changed", "time": 69.4, "previous": "waiting_for_landing", "state": "completed", "reason": "landed and disarmed"}
